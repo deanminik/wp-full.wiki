@@ -53,6 +53,8 @@ Go to settings json to be able to work with html inside the react js
 
 ### Problems reading the changes automatically from jsx to our build directory?
 
+First, if you tried to use npm run start after installation and constructor of build command. And it is not working, start with the following steps. 
+
 Install the **watch**via npm. 
 It checks all the files inside a directory and when you change something or on-save, it will re-run all the scripts inside package.json. So steps -
 Install watch by "npm install watch"
