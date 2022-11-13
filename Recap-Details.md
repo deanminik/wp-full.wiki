@@ -20,12 +20,15 @@ Is the URL of the post, it is common to add it inside a <a></a> inside a title
 The main text inside every post 
 
 
-<?php while (have_posts()) {
+<?php
+ while (have_posts()) {
     the_post(); ?>
     <h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2>
     <?php the_content(); ?>
     <hr>
 <?php } ?>
+
+![](https://drive.google.com/file/d/1gaDpCV-phb-Snp_8KPgPDOdAOAPvF9iZ/view?usp=sharing)
 
 
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
