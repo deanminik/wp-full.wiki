@@ -1,8 +1,8 @@
 ## Loop in WordPress
 
-### Post
+### Post and pages
 
-It is common to use this code in a single.php
+It is common to use this code in a single.php or pages.php. Just create those empty files and add this code below. 
 
 **have_posts()**
 Is the count of posts you have in your database.
@@ -28,7 +28,8 @@ The main text inside every post
     <hr>
 <?php } ?>
 
-![](https://drive.google.com/file/d/1gaDpCV-phb-Snp_8KPgPDOdAOAPvF9iZ/view?usp=sharing)
+<img height=100% width=100% src="https://drive.google.com/uc?export=view&id=1gaDpCV-phb-Snp_8KPgPDOdAOAPvF9iZ">
+
 
 
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
