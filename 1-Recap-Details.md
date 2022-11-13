@@ -1,3 +1,27 @@
+## Files
+### index.php
+It shows whatever you want at the beginning 
+
+### single.php
+For posts
+
+### page.php
+For normal pages
+
+### header.php 
+Create a header.php with the elements.
+To call the header section in the page.php or single.php etc
+add the: 
+**get_header();**
+
+
+### footer.php
+Create a footer.php with the elements.
+To call the footer section in the page.php or single.php etc
+add the: 
+**get_footer();**
+
+
 ## Loop in WordPress
 
 ### Post and pages
@@ -33,3 +57,5 @@ The main text inside every post
 
 
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
+
+## Header and footer
