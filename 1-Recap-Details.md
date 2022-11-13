@@ -1,3 +1,4 @@
+You can start with this commiy https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
 ## Files
 ### index.php
 It shows whatever you want at the beginning 
