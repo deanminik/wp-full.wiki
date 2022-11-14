@@ -61,8 +61,13 @@ The main text inside every post
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
 
 ## functions.php
-add_action(); 
-This has 2 arguments 
+**add_action(); **
+
+This has 2 arguments, the first argument is to indicate what kind of instructions we are giving it, and depending what are the instructions, wp will run that functions several times. For example. 
+**wp_enqueue_scripts **
+ 
+See this example in this commit.
+https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb743/wp-content/themes/fictional-university-theme/functions.php
 
 ## Header and footer
 
