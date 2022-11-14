@@ -14,6 +14,9 @@ Create a header.php with the elements.
 To call the header section in the page.php or single.php etc
 add the: 
 **get_header();**
+But for WordPress we use 
+**wp_header();** instead of the first one.
+This is useful if you want to call the header bar tool of WordPress and the CSS files that you add using **wp_enqueue_style** in the **functions.php** file
 
 
 ### footer.php
@@ -21,6 +24,8 @@ Create a footer.php with the elements.
 To call the footer section in the page.php or single.php etc
 add the: 
 **get_footer();**
+But for WordPress we use 
+**wp_footer();**
 
 **functions.php**
 This is the file to have a conversation with WordPress itself
@@ -63,7 +68,10 @@ Detail: the previews code with the permalink is used in an archive.php, in a sin
 ## functions.php
 ### add_action();
 
-This has 2 arguments, the first argument is to indicate what kind of instructions we are giving it, and depending on what are the instructions, wp will run that function several times. For example. **wp_enqueue_scripts** = Hi WordPress I want to load some CSS and js file for example 
+This has 2 arguments, the first argument is to indicate what kind of instructions we are giving it, and depending on what are the instructions, wp will run that function several times. For example. **wp_enqueue_scripts** = Hi WordPress I want to load some CSS and js file for example.
+
+The second parameter is the name of the function we want to call.
+**add_action('wp_enqueue_scripts','add_my_styles');**
  
 See this example in this commit.
 https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb743/wp-content/themes/fictional-university-theme/functions.php
