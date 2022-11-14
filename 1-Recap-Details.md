@@ -15,7 +15,7 @@ To call the header section in the page.php or single.php etc
 add the: 
 **get_header();**
 But for WordPress we use 
-**wp_header();** instead of the first one.
+**wp_header();** instead of the first one. But in the header.php
 This is useful if you want to call the header bar tool of WordPress and the CSS files that you add using **wp_enqueue_style** in the **functions.php** file
 
 
@@ -25,7 +25,7 @@ To call the footer section in the page.php or single.php etc
 add the: 
 **get_footer();**
 But for WordPress we use 
-**wp_footer();**
+**wp_footer();** But only in the footer.php
 
 **functions.php**
 This is the file to have a conversation with WordPress itself
