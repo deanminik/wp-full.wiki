@@ -22,7 +22,8 @@ To call the footer section in the page.php or single.php etc
 add the: 
 **get_footer();**
 
-
+**functions.php**
+This is the file to have a conversation with WordPress itself
 ## Loop in WordPress
 
 ### Post and pages
@@ -59,4 +60,9 @@ The main text inside every post
 
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
 
+## functions.php
+add_action(); 
+This has 2 arguments 
+
 ## Header and footer
+
