@@ -80,6 +80,6 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 
 ## PHP WordPress functions 
 ### get_theme_file_uri()
-This is useful if you want to call the route of a directory and call it inside a style tag 
+This is useful if you want to call the route of a directory and call it inside a style tag. Instead to add domain/wp-content/themeName/images  
 
 `<div class="page-banner__bg-image" style="background-image: url(<?php echo get_theme_file_uri('images/library-hero.jpg') ?>)"></div>`
