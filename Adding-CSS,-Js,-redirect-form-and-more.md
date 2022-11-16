@@ -31,3 +31,13 @@ add_filter('mime_types', 'webp_upload_mimes');
     return $result;
 }
 add_filter('file_is_displayable_image', 'webp_is_displayable', 10, 2);`
+
+## Redirect page with php 
+`
+$current_url = home_url($_SERVER['REQUEST_URI']);
+
+if (strpos($current_url, '/soluciones-por-industria/puertos/') == true) {
+	header("Location: https://www.matra.co.cr/content/");
+	die();
+}
+`
