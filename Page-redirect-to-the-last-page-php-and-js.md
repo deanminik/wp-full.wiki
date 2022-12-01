@@ -1,16 +1,6 @@
-**This code was not tested, it just copied from another project **
-
+## This code was not tested, it just copied from another project, use the edit editor to get the complete code 
+`
 <?php
-	/**
-	 * The template for displaying all pages.
-	 *
-	 * @package Betheme
-	 * @author Muffin group
-	 * @link http://muffingroup.com
-	 */
-
-	get_header();
-	//
 	if( is_page( 597 ) ){
 		//Página gracias
 		?>
@@ -31,3 +21,4 @@
 		<?php
 	}//end if( is_page( 597 ) )
 ?>
+`
