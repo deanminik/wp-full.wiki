@@ -1,3 +1,4 @@
+```
 //form 
  $(".wpcf7-form-control.wpcf7-submit" ).click(function(){
      setTimeout(() => {
@@ -20,3 +21,5 @@ if (pageURL == thanks) {
       window.location = "https://www.westcoastrealtycr.com";
     }, 10000);
   }
+
+```
