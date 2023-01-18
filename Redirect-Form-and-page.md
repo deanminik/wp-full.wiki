@@ -36,3 +36,29 @@ function redirect_404() {
 }
 add_action( 'template_redirect', 'redirect_404' );
 ```
+
+You can add a delay before redirecting by including a sleep() function call for the number of seconds you want to delay, and then use the wp_redirect() function. Here's an example of how you can add a 5-second delay before redirecting to the home page:
+```
+function redirect_404() {
+    global $wp_query;
+    if ( $wp_query->is_404 ) {
+        sleep(5);
+        wp_redirect( home_url() );
+        exit;
+    }
+}
+add_action( 'template_redirect', 'redirect_404' );
+```
+
+Note that the sleep() function will pause the execution of the script, which may cause performance issues. Instead of sleep(), you can use JavaScript to achieve the same result:
+
+```
+function redirect_404() {
+    global $wp_query;
+    if ( $wp_query->is_404 ) {
+        echo "<script>setTimeout(function(){ window.location.href = '" . home_url() . "'; }, 5000);</script>";
+        exit;
+    }
+}
+add_action( 'template_redirect', 'redirect_404' );
+```
