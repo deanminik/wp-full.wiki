@@ -25,40 +25,32 @@ if (pageURL == thanks) {
 
 ```
 ## Redirect after 404 
-You can use the status_header() function in WordPress to check the status code of a URL and redirect to the home page if it returns a 404 (not found) status. Here is an example code snippet:
-```
-function redirect_404() {
-    global $wp_query;
-    if ( $wp_query->is_404 ) {
-        wp_redirect( home_url() );
-        exit;
-    }
-}
-add_action( 'template_redirect', 'redirect_404' );
-```
 
-You can add a delay before redirecting by including a sleep() function call for the number of seconds you want to delay, and then use the wp_redirect() function. Here's an example of how you can add a 5-second delay before redirecting to the home page:
-```
-function redirect_404() {
-    global $wp_query;
-    if ( $wp_query->is_404 ) {
-        sleep(5);
-        wp_redirect( home_url() );
-        exit;
-    }
-}
-add_action( 'template_redirect', 'redirect_404' );
-```
+This code uses the XMLHttpRequest() object to send an HTTP request to the current URL, and checks the status code of the response. If the status code is 404 (not found), it redirects the user to the home page using the window.location.href property.
 
-Note that the sleep() function will pause the execution of the script, which may cause performance issues. Instead of sleep(), you can use JavaScript to achieve the same result:
+You can add this code to your theme's header.php file and it should work.
 
+Note that this script will make a request to the same page and will work as long as the browser doesn't have the page cached and the user is not navigating through a cached version of the page.
 ```
-function redirect_404() {
-    global $wp_query;
-    if ( $wp_query->is_404 ) {
-        echo "<script>setTimeout(function(){ window.location.href = '" . home_url() . "'; }, 5000);</script>";
-        exit;
-    }
-}
-add_action( 'template_redirect', 'redirect_404' );
+<script>
+    // Get the URL of the current page
+    var currentUrl = window.location.href;
+
+    // Create an HTTP request to check the status of the URL
+    var http = new XMLHttpRequest();
+    http.open('HEAD', currentUrl);
+    http.onreadystatechange = function() {
+        if (this.readyState === 4) {
+            // Check if the status code is 404 (not found)
+            if (this.status === 404) {
+                // Add a delay of 5 seconds before redirecting
+                setTimeout(function(){
+                    // Redirect to the home page
+                    window.location.href = '<?php echo home_url(); ?>';
+                }, 5000);
+            }
+        }
+    };
+    http.send();
+</script>
 ```
