@@ -109,6 +109,15 @@ while (have_posts()) {
     <hr>
 <?php }
 ```
+### Add a title to the tabs of the windows
 
+![image](https://user-images.githubusercontent.com/43184649/220294687-16620626-2963-4a4e-a644-cc6f0f5e85dd.png)
 
+```
+//ADDING TTILE DINAMICALLY 
+function university_features(){
+    add_theme_support('title-tag'); //title-tag is not the only one.
+}
+add_action('after_setup_theme','university_features');
+```
 
