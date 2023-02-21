@@ -121,3 +121,8 @@ function university_features(){
 add_action('after_setup_theme','university_features');
 ```
 
+### URL of the site
+```
+<li><a href="<?php echo site_url('/about-us/')?>">About Us</a></li>
+```
+
