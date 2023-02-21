@@ -90,6 +90,10 @@ Also you can check it here
 https://github.com/deanminik/wp-full/commit/3348b8fe99439f0d899a55377704f81ffa7eb743#diff-9f7b36ef973cce9f731a9699dc2f35729a947d95fd95c7adbe9ee3d03fd2e448
 
 ### Loop with have_posts()
+**the_post()**
+**the_permalink()**
+**the_title()**
+**the_content()**
 ![carbon](https://user-images.githubusercontent.com/43184649/220289814-948b5118-e760-44cf-b699-425151140f0f.png)
 
 ```
