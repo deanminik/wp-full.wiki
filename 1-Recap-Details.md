@@ -89,7 +89,22 @@ This is useful if you want to call the route of a directory and call it inside a
 Also you can check it here 
 https://github.com/deanminik/wp-full/commit/3348b8fe99439f0d899a55377704f81ffa7eb743#diff-9f7b36ef973cce9f731a9699dc2f35729a947d95fd95c7adbe9ee3d03fd2e448
 
-Get posts
-![ray-so-export(1)](https://user-images.githubusercontent.com/43184649/220288292-b75dd23f-8ba3-4dc0-9cd4-ddc2e929e5e1.png)
+### Loop with have_posts()
+![carbon](https://user-images.githubusercontent.com/43184649/220289814-948b5118-e760-44cf-b699-425151140f0f.png)
+
+```
+while (have_posts()) {
+    # code...
+    the_post(); ?>
+    <h2>
+        <a href="<?php the_permalink(); ?>">
+            <?php the_title(); ?>
+        </a>
+    </h2>
+    <?php the_content() ?>
+    <hr>
+<?php }
+```
+
 
 
