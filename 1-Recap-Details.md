@@ -5,9 +5,13 @@ You can start with this commit https://github.com/deanminik/wp-full/commits/3348
 
 this will print 50 on the page, end that's because we are using **echo** within the function 
 
-But if we use **return** instead  in the function , this won't print anything  
+But if we use **return** instead  in the function, this won't print anything  
 
 ![image](https://user-images.githubusercontent.com/43184649/223256360-81dba880-cba8-4b20-a550-fbe9109f0afa.png)
+
+So is better to use **return** to work with the result like this: 
+
+![image](https://user-images.githubusercontent.com/43184649/223258395-c3db2558-b62b-476d-8eca-bf750055f964.png)
 
 
 ## Files
