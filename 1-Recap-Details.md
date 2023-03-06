@@ -13,6 +13,16 @@ So is better to use **return** to work with the result like this:
 
 ![image](https://user-images.githubusercontent.com/43184649/223258395-c3db2558-b62b-476d-8eca-bf750055f964.png)
 
+### When to use echo in wp 
+To identify the functions, when the function starts with the word **get** that means we need to use **echo** 
+because inside the function use **returns**
+
+![image](https://user-images.githubusercontent.com/43184649/223260970-c5a28ef4-b3f9-4840-92d2-abf32bc26f01.png)
+
+With **the** at the beginning, we do not need to use **echo**  because the functions did it for us. 
+
+
+
 
 ## Files
 ### index.php
