@@ -1,4 +1,9 @@
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
+## Manuals of WordPress
+https://codex.wordpress.org/
+
+https://developer.wordpress.org/
+
 ## Difference between echo and not echo 
 
 ![image](https://user-images.githubusercontent.com/43184649/223254654-838f5102-531e-4b27-826c-7ae020261d6b.png)
