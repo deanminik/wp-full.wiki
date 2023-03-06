@@ -1,4 +1,15 @@
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
+## Difference between echo and not echo 
+
+![image](https://user-images.githubusercontent.com/43184649/223254654-838f5102-531e-4b27-826c-7ae020261d6b.png)
+
+this will print 50 on the page, end that's because we are using **echo** within the function 
+
+But if we use **return** instead  in the function , this won't print anything  
+
+![image](https://user-images.githubusercontent.com/43184649/223256360-81dba880-cba8-4b20-a550-fbe9109f0afa.png)
+
+
 ## Files
 ### index.php
 It shows whatever you want at the beginning 
