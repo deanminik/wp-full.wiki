@@ -126,3 +126,12 @@ add_action('after_setup_theme','university_features');
 <li><a href="<?php echo site_url('/about-us/')?>">About Us</a></li>
 ```
 
+### ID of the page child page
+
+**wp_get_post_parent_id(get_the_ID());**
+
+https://github.com/deanminik/wp-full/commit/00cfa242397d66ee214aa33cf49d27d2086cba50
+
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7153978?start=0#overview
+
+
