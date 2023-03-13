@@ -1,17 +1,15 @@
 ## Redirect form 
 ```
 //form 
- $(".wpcf7-form-control.wpcf7-submit" ).click(function(){
-     setTimeout(() => {
-      if ( $('.wpcf7-form').attr('data-status') == 'sent' ) {
-        window.location = "https://www.westcoastrealtycr.com/thanks/";
-  
-      }else{
-      
-      }
-     }, 2000);
-   
-   });
+jQuery(document).ready(function () {
+		if (jQuery(".row-form")) {
+			document.addEventListener('wpcf7mailsent', function (event) {
+				setTimeout(function () {
+					location.reload();
+				}, 10000);
+			}, false);
+		}
+	});
 // end form 
 
 var thanks = "https://www.westcoastrealtycr.com/thanks/"
