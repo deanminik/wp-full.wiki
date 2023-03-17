@@ -11,7 +11,9 @@ jQuery(document).ready(function () {
 		}
 	});
 // end form 
-
+```
+## Redirect thank page  
+```
 var thanks = "https://www.westcoastrealtycr.com/thanks/"
 var pageURL = $(location).attr("href");
 if (pageURL == thanks) {
