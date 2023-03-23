@@ -64,6 +64,10 @@ But for WordPress we use
 
 **functions.php**
 This is the file to have a conversation with WordPress itself
+
+### archive.php
+To show posts according to the categorize 
+
 ## Loop in WordPress
 
 ### Post and pages
