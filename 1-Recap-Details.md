@@ -113,6 +113,12 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 
 ## PHP WordPress functions 
 
+### get_the_category_list
+Get the category name of the post inside a loop 
+```
+echo get_the_category_list(', ')
+```
+
 ### the_time('F')
 It is the time of the post 
 the_time('F') -> F for months 
