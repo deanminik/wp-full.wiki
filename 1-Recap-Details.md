@@ -39,6 +39,8 @@ For posts
 ### page.php
 For normal pages
 
+![image](https://user-images.githubusercontent.com/43184649/227130903-1224926b-584f-4cba-bd9d-e77f74ab1365.png)
+
 ### front-page.php
 This is use for home page 
 
