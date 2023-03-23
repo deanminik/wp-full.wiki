@@ -67,6 +67,10 @@ This is the file to have a conversation with WordPress itself
 
 ### archive.php
 To show posts according to the categorize 
+**the_archive_title();**
+**the_archive_description();**
+https://github.com/deanminik/wp-full/commit/312c1df6a96911b5285663ea2e59433de4c95a38
+
 
 ## Loop in WordPress
 
