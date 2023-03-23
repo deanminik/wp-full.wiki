@@ -39,6 +39,9 @@ For posts
 ### page.php
 For normal pages
 
+### front-page.php
+This is use for home page 
+
 ### header.php 
 Create a header.php with the elements.
 To call the header section in the page.php or single.php etc
