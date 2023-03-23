@@ -112,6 +112,15 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 ## Header and footer
 
 ## PHP WordPress functions 
+
+### the_time('F')
+It is the time of the post 
+the_time('F') -> F for months 
+the_time('Y') -> for years
+
+**Reference**
+https://www.lockedownseo.com/dates-and-times-in-wordpress
+
 ### get_theme_file_uri()
 This is useful if you want to call the route of a directory and call it inside a style tag. Instead to add domain/wp-content/themeName/images  
 
