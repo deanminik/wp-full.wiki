@@ -108,6 +108,20 @@ The main text inside every post
 
 Detail: the previews code with the permalink is used in an archive.php, in a single.php just delete the <a href="<?php the_permalink(); ?>"></a> because we do not want a url in the title inside the post 
 
+### Custom queries
+Useful to call posts or pages in a custom way combined with **while loop** 
+```
+   $homepagePosts = new WP_Query(array(
+                'posts_per_page' => 2,
+                // 'category_name' => 'awards'
+                // 'post_type' => 'page' 
+
+            ));
+```
+you have to mix it with the function **wp_reset_postdata()** to clean the custom query after used it 
+![image](https://user-images.githubusercontent.com/43184649/227438090-7ce67999-8437-4031-83d4-579ab35c9d1e.png)
+https://github.com/deanminik/wp-full/commit/02a3b7d7e3d748f2a036da347cdc6e6b78b8e317?diff=unified
+
 ## functions.php
 ### add_action();
 
@@ -122,6 +136,9 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 ## Header and footer
 
 ## PHP WordPress functions 
+### wp_trim_words(get_the_content,18)
+![image](https://user-images.githubusercontent.com/43184649/227438976-9a5d5346-c0ca-4e87-ad4b-1089bdf44c9c.png)
+
 
 ### get_the_category_list
 Get the category name of the post inside a loop 
