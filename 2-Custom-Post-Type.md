@@ -8,19 +8,17 @@ professors
 ## Steps:
 Go to functions.php to register a new custom post type and add this code 
 
-```
-    <?php
-     
+``` 
     function university_post_types() {
-      register_post_type('event', array(
+      register_post_type('here_name_of_the_custom_post_type_to_register', array(
         'public' => true,
         'show_in_rest' => true,
         'labels' => array(
-          'name' => 'Events',
-          'add_new_item' => 'Add New Event',
-          'edit_item' => 'Edit Event',
-          'all_items' => 'All Events',
-          'singular_name' => 'Event'
+          'name' => 'here_name_of_the_custom_post_type_to_wordpress_dashboard',
+          'add_new_item' => 'Add New something',
+          'edit_item' => 'Edit something',
+          'all_items' => 'All something',
+          'singular_name' => 'something'
         ),
         'menu_icon' => 'dashicons-calendar'
       ));
