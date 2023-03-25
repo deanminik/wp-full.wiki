@@ -42,7 +42,26 @@ En esta tabla se almacena el nombre de las taxonomías del contenido, por ejempl
 ### wp_termmeta
  En esta tabla se almacén datos adicionales para cada nombre de taxonomía.
 
+### Tables of Contents with Taxonomies
+The content of the website is stored in the wp_content table, however this content is organized through taxonomies, previously we had indicated that the wp_terms table stores these taxonomy names.
 
+However, in order for the content to be related to its taxonomy name, there are intermediate tables, as seen in the following image.
+![tablas-taxonomia-contenido](https://user-images.githubusercontent.com/43184649/227746306-54f6cf89-ba76-4020-b6a9-eea0807e0356.svg)
+
+**The intermediate tables that relate wp_content to wp_terms are:**
+
+     **wp_term_taxonomy:** The type of taxonomy is stored in this table, that is, although we have the name of the taxonomy in the wp_terms table, in this table we group it by type, some types are: category, post_tag, etc.
+     **wp_term_relationship:** Through this table a content record is related to its taxonomy type, for example a specific entry could have one or more categories and one or more tags
+
+The following image will help us to better understand these tables that relate the content with the taxonomy name to which they correspond.
+
+![tabla-wp-term-relationship](https://user-images.githubusercontent.com/43184649/227746367-0eed57d4-14d1-48b3-a868-d16f7003f685.svg)
+
+We see that the entry "Hello World" has a category (category) and a label (tag), the category to which it is related is called "Blog" and the label to which it is related is the label called "Greeting".
+
+**Conclusion**
+
+As you have seen, WordPress by default has a database structure with few tables, all global settings are stored in one table, also the main tables have metadata tables, and to organize the content we have taxonomy tables.
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
 ## Manuals of WordPress
 https://codex.wordpress.org/
