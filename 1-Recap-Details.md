@@ -1,3 +1,11 @@
+## Database
+WordPress has in total 12 tables by default to work 
+The table wp_links is not useful but wp still implements that tab
+le for older versions 
+
+![diagrama-estructra-base-datos-WordPress](https://user-images.githubusercontent.com/43184649/227745857-d31520b8-119c-4b0c-a298-68623873ea2d.svg)
+
+
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
 ## Manuals of WordPress
 https://codex.wordpress.org/
