@@ -125,6 +125,14 @@ https://github.com/deanminik/wp-full/commit/02a3b7d7e3d748f2a036da347cdc6e6b78b8
 ## functions.php
 ### add_action();
 
+In WordPress, "actions" are a way for developers to add or modify functionality in specific places throughout the site.
+
+Think of actions as hooks that allow you to "hook" into certain parts of WordPress and execute your own code. When WordPress reaches a specific point in its code where an action is registered, it will execute all the functions that have been attached to that action.
+
+For example, you might want to add a button to the end of a blog post that allows users to share the post on social media. You could use the "the_content" action hook, which fires at the end of the post content, to add your button. When WordPress reaches that point in the code, it will execute the function you've written to add the button.
+
+Actions are an important part of WordPress development, as they allow developers to modify the behavior of WordPress without directly modifying its core code. This makes it easier to maintain and update your site, as you can make changes through actions and hooks rather than making direct modifications to the WordPress codebase.
+
 This has 2 arguments, the first argument is to indicate what kind of instructions we are giving it, and depending on what are the instructions, wp will run that function several times. For example. **wp_enqueue_scripts** = Hi WordPress I want to load some CSS and js file for example.
 
 The second parameter is the name of the function we want to call.
