@@ -18,22 +18,28 @@ The WordPress database structure considers that each main table has its metadata
 
 The name of the metadata table includes the name of the main table, for example for the main table wp_users its metadata table is called wp_usermeta.
 
-
-  **  wp_comments:** 
+### wp_comments: 
 Esta es la tabla en donde se almacenan los comentarios del sitio, además incluy campos de monitoreo, como Ip del usuario, fecha, etc.
-    **wp_commentmeta:** 
+
+### wp_commentmeta:
 Almacena metadatos de los comentarios, por ejemplo datos relacionados a la aprobación del comentario.
-   ** wp_users:**
+
+### wp_users:
  En esta tabla se almacenan los usuarios, tiene campos como correo, clave, usuario, etc.
-    **wp_usermeta: **
+
+### wp_usermeta:
 Los metadatos del usuario incluyen: información personal adicional, personalizaciones del backend, configuraciones de plugins a nivel de usuario, etc.
-    **wp_posts: **
+
+### wp_posts
 En esta tabla se almacena todo el contenido de nuestro sitio: entradas, páginas, menús, etc., tien campos como: título, contenido, tipo, etc.
-    **wp_postmeta: **
+
+### wp_postmeta:
 Aqui se almacena información adicional para cada registro de contenido, por ejemplo si el contenido esta siendo editado, los campos personalizados, etc.
-   ** wp_terms: **
+
+### wp_terms
 En esta tabla se almacena el nombre de las taxonomías del contenido, por ejemplo: nombres de categorías, nombres de etiquetas, etc.
-   ** wp_termmeta:**
+
+### wp_termmeta
  En esta tabla se almacén datos adicionales para cada nombre de taxonomía.
 
 
