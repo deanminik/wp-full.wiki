@@ -3,7 +3,38 @@ WordPress has in total 12 tables by default to work
 The table wp_links is not useful but wp still implements that tab
 le for older versions 
 
+A relational database is made up of tables; The current structure of the WordPress database is made up of 11 tables by default.
+
 ![diagrama-estructra-base-datos-WordPress](https://user-images.githubusercontent.com/43184649/227745857-d31520b8-119c-4b0c-a298-68623873ea2d.svg)
+
+### wp_options
+those are options from the WordPress site
+![image](https://user-images.githubusercontent.com/43184649/227745956-2c0b6aed-a74c-404f-bbb9-9dcac0d9fc67.png)
+
+### Tables with Metadata
+The main tables are associated with metatables 
+![tablas-metadatos](https://user-images.githubusercontent.com/43184649/227746028-c0b6c043-2ae0-42e0-bad4-a393f7243b99.svg)
+The WordPress database structure considers that each main table has its metadata table, which expands the number of fields that a particular record can have.
+
+The name of the metadata table includes the name of the main table, for example for the main table wp_users its metadata table is called wp_usermeta.
+
+
+  **  wp_comments:** 
+Esta es la tabla en donde se almacenan los comentarios del sitio, además incluy campos de monitoreo, como Ip del usuario, fecha, etc.
+    **wp_commentmeta:** 
+Almacena metadatos de los comentarios, por ejemplo datos relacionados a la aprobación del comentario.
+   ** wp_users:**
+ En esta tabla se almacenan los usuarios, tiene campos como correo, clave, usuario, etc.
+    **wp_usermeta: **
+Los metadatos del usuario incluyen: información personal adicional, personalizaciones del backend, configuraciones de plugins a nivel de usuario, etc.
+    **wp_posts: **
+En esta tabla se almacena todo el contenido de nuestro sitio: entradas, páginas, menús, etc., tien campos como: título, contenido, tipo, etc.
+    **wp_postmeta: **
+Aqui se almacena información adicional para cada registro de contenido, por ejemplo si el contenido esta siendo editado, los campos personalizados, etc.
+   ** wp_terms: **
+En esta tabla se almacena el nombre de las taxonomías del contenido, por ejemplo: nombres de categorías, nombres de etiquetas, etc.
+   ** wp_termmeta:**
+ En esta tabla se almacén datos adicionales para cada nombre de taxonomía.
 
 
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
