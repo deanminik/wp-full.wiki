@@ -11,7 +11,7 @@ A relational database is made up of tables; The current structure of the WordPre
 those are options from the WordPress site
 ![image](https://user-images.githubusercontent.com/43184649/227745956-2c0b6aed-a74c-404f-bbb9-9dcac0d9fc67.png)
 
-### Tables with Metadata
+## Tables with Metadata
 The main tables are associated with metatables 
 ![tablas-metadatos](https://user-images.githubusercontent.com/43184649/227746028-c0b6c043-2ae0-42e0-bad4-a393f7243b99.svg)
 The WordPress database structure considers that each main table has its metadata table, which expands the number of fields that a particular record can have.
