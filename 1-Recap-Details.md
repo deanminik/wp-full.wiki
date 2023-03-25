@@ -50,8 +50,13 @@ However, in order for the content to be related to its taxonomy name, there are 
 
 **The intermediate tables that relate wp_content to wp_terms are:**
 
-     **wp_term_taxonomy:** The type of taxonomy is stored in this table, that is, although we have the name of the taxonomy in the wp_terms table, in this table we group it by type, some types are: category, post_tag, etc.
-     **wp_term_relationship:** Through this table a content record is related to its taxonomy type, for example a specific entry could have one or more categories and one or more tags
+**wp_term_taxonomy:** 
+
+The type of taxonomy is stored in this table, that is, although we have the name of the taxonomy in the wp_terms table, in this table we group it by type, some types are: category, post_tag, etc.
+
+**wp_term_relationship:** 
+
+Through this table a content record is related to its taxonomy type, for example a specific entry could have one or more categories and one or more tags
 
 The following image will help us to better understand these tables that relate the content with the taxonomy name to which they correspond.
 
@@ -62,6 +67,9 @@ We see that the entry "Hello World" has a category (category) and a label (tag),
 **Conclusion**
 
 As you have seen, WordPress by default has a database structure with few tables, all global settings are stored in one table, also the main tables have metadata tables, and to organize the content we have taxonomy tables.
+https://decodecms.com/estructura-de-la-base-de-datos-de-wordpress/
+
+
 You can start with this commit https://github.com/deanminik/wp-full/commits/3348b8fe99439f0d899a55377704f81ffa7eb743
 ## Manuals of WordPress
 https://codex.wordpress.org/
