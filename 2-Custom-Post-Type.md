@@ -34,7 +34,7 @@ and you will get this.
 ## Call Custom Post Type
 https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8f068?diff=unified
 
-1-Select the page like page.php, front-page.php, single.php or archive to show the data.
+1-Select the page like front-page.php to show a small list of posts
  
 2-Create a custom query like this 
 
@@ -52,3 +52,11 @@ while ($homepageEvents->have_posts()) {
 }
 
 ``` 
+3-For single pages single.php There is a detail 
+If you do not see any content after clicking a post in the single page you should follow this:
+
+Go to settings -> permalinks and click the save changes button
+![image](https://user-images.githubusercontent.com/43184649/227760022-a81e4758-8f28-43a2-89ac-b822a12aa920.png)
+
+Then if you refresh the single page of that post, you will see the content 
+
