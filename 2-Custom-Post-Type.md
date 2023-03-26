@@ -5,7 +5,7 @@ In this case, we are going to add examples like:
 events
 professors 
 
-## Create a custom post type:
+## Create a Custom Post Type:
 We can add this code into functions.php but the best way is to create a folder inside **wp_content** called **mu-plugins** and create a php file with whatever name and this code
 
 ``` 
@@ -79,7 +79,7 @@ while (have_posts()) {
 get_footer();
 ?>
 ```
-## Call all custom post 
+## Call (all) Custom Post Types 
 Create an archive file like **archive-event.php** and you can use this code.
 
 ```
