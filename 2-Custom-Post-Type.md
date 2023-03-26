@@ -5,7 +5,7 @@ In this case, we are going to add examples like:
 events
 professors 
 
-## Steps:
+## Create a custom post type:
 We can add this code into functions.php but the best way is to create a folder called inside **wp_content** called **mu-plugins** create a php file with whatever name and this code
 
 ``` 
