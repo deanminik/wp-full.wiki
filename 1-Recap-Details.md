@@ -1,4 +1,5 @@
 ## Database
+https://codex.wordpress.org/Database_Description
 ![image](https://user-images.githubusercontent.com/43184649/227752977-14b6cc4d-482a-435f-8993-121dfa6f416d.png)
 
 WordPress has in total 12 tables by default to work 
