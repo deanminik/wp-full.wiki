@@ -27,7 +27,8 @@ We can add this code into functions.php but the best way is to create a folder i
     add_action('init', 'university_post_types');
 
 ```
-and you will get this 
+and you will get this. 
+
 ![image](https://user-images.githubusercontent.com/43184649/227759659-59ec5682-4390-4e91-a1e0-1400a9b73f62.png)
 
 ## Call Custom Post Type
@@ -41,7 +42,7 @@ https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8
 <?php
 $homepageEvents = new WP_Query(array(
     'posts_per_page' => 2,
-    'post_type' => 'event'
+    'post_type' => 'nameof_the post_type_you_want_to_use'
 ));
 while ($homepageEvents->have_posts()) {
     $homepageEvents->the_post(); 
