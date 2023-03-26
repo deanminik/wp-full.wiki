@@ -30,7 +30,8 @@ We can add this code into functions.php but the best way is to create a folder i
 ## Call Custom Post Type
 https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8f068?diff=unified
 
-1-Select the page like page.php, front-page.php, single.php or archive to show the data 
+1-Select the page like page.php, front-page.php, single.php or archive to show the data.
+ 
 2-Create a custom query like this 
 
 ``` 
