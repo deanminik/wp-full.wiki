@@ -6,7 +6,7 @@ events
 professors 
 
 ## Steps:
-We can add this code into functions.php but the best way is to create a folder called inside wp_content called **mu-plugins** create a php file with whatever name and this code
+We can add this code into functions.php but the best way is to create a folder called inside **wp_content** called **mu-plugins** create a php file with whatever name and this code
 
 ``` 
     function university_post_types() {
@@ -27,3 +27,22 @@ We can add this code into functions.php but the best way is to create a folder c
     add_action('init', 'university_post_types');
 
 ```
+## Call Custom Post Type
+
+1-Select the page like page.php, front-page.php, single.php or archive to show the data 
+2-Create a custom query like this 
+
+``` 
+<?php
+$homepageEvents = new WP_Query(array(
+    'posts_per_page' => 2,
+    'post_type' => 'event'
+));
+while ($homepageEvents->have_posts()) {
+    $homepageEvents->the_post(); 
+
+    // html code 
+  
+}
+
+``` 
