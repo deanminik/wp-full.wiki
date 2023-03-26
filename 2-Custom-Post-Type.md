@@ -27,6 +27,9 @@ We can add this code into functions.php but the best way is to create a folder i
     add_action('init', 'university_post_types');
 
 ```
+and you will get this 
+![image](https://user-images.githubusercontent.com/43184649/227759659-59ec5682-4390-4e91-a1e0-1400a9b73f62.png)
+
 ## Call Custom Post Type
 https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8f068?diff=unified
 
