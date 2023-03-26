@@ -63,3 +63,18 @@ Then if you refresh the single page of that post, you will see the content
 
 Also, it is important to create a specific single page like single-name_of_the_custom_post.php for example **single-event.php**
 
+```
+<?php
+get_header();
+while (have_posts()) {
+    the_post(); ?>
+    <h1 class="page-banner__title"><?php the_title(); ?></h1>
+    <a href="<?php echo get_post_type_archive_link('event'); ?>">
+        Events Home
+    </a>
+    <?php the_content(); ?>
+<?php }
+get_footer();
+?>
+```
+
