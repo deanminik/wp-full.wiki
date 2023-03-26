@@ -52,11 +52,14 @@ while ($homepageEvents->have_posts()) {
 }
 
 ``` 
-3-For single pages single.php There is a detail 
-If you do not see any content after clicking a post in the single page you should follow this:
+3-For single pages there is a detail 
+If you do not see any content after clicking a post on the single page you should follow this:
 
-Go to settings -> permalinks and click the save changes button
+Go to settings -> permalinks and click the save changes button.
+
 ![image](https://user-images.githubusercontent.com/43184649/227760022-a81e4758-8f28-43a2-89ac-b822a12aa920.png)
 
 Then if you refresh the single page of that post, you will see the content 
+
+Also, it is important to create a specific single page like single-name_of_the_custom_post.php for example **single-event.php**
 
