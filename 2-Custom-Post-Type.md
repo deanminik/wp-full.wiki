@@ -11,6 +11,7 @@ We can add this code into functions.php but the best way is to create a folder i
 ``` 
     function university_post_types() {
       register_post_type('here_name_of_the_custom_post_type_to_register', array(
+        'has_archive' => true,
         'public' => true,
         'show_in_rest' => true,
         'labels' => array(
@@ -31,10 +32,10 @@ and you will get this.
 
 ![image](https://user-images.githubusercontent.com/43184649/227759659-59ec5682-4390-4e91-a1e0-1400a9b73f62.png)
 
-## Call Custom Post Type
+## Call a Custom Post Type
 https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8f068?diff=unified
 
-1-Select the page like front-page.php to show a small list of posts
+1-Select a page like front-page.php to show a small list of posts
  
 2-Create a custom query like this 
 
@@ -77,4 +78,4 @@ while (have_posts()) {
 get_footer();
 ?>
 ```
-
+## Call all custom post 
