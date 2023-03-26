@@ -6,7 +6,7 @@ events
 professors 
 
 ## Create a custom post type:
-We can add this code into functions.php but the best way is to create a folder called inside **wp_content** called **mu-plugins** create a php file with whatever name and this code
+We can add this code into functions.php but the best way is to create a folder inside **wp_content** called **mu-plugins** and create a php file with whatever name and this code
 
 ``` 
     function university_post_types() {
