@@ -42,7 +42,7 @@ https://github.com/deanminik/wp-full/commit/7cb13b264b38d773625fdfec6cf7e830b0e8
 <?php
 $homepageEvents = new WP_Query(array(
     'posts_per_page' => 2,
-    'post_type' => 'nameof_the post_type_you_want_to_use'
+    'post_type' => 'name_of_the post_type_you_want_to_call'
 ));
 while ($homepageEvents->have_posts()) {
     $homepageEvents->the_post(); 
