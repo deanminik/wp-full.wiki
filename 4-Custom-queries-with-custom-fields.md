@@ -10,11 +10,11 @@ Useful to call posts or pages in a custom way combined with a while loop
                 'orderby' => 'meta_value_num',//came from the value of the custom field
                 'order' => 'ASC',
                 'meta_query' => array(
-                    array(
+                    array(//show our posts according to this specifications 
                         'key' => 'event_date', // from here is to show only future events
-                        'compare' => '>=',
-                        'value' => $today,
-                        'type' => 'numeric'
+                        'compare' => '>=', // event_data_value >= $today
+                        'value' => $today, // event_data_value >= $today
+                        'type' => 'numeric' // we are comparing numbers 
                     )
                 )
             ));
