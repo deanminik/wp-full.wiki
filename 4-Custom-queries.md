@@ -1,3 +1,4 @@
+Useful to call posts or pages in a custom way combined with a while loop
 ```
 
             <?php
@@ -5,8 +6,8 @@
             $homepageEvents = new WP_Query(array(
                 'posts_per_page' => -1, // -1 shows all events 
                 'post_type' => 'event',
-                'meta_key' => 'event_date',
-                'orderby' => 'meta_value_num',
+                'meta_key' => 'event_date',//this came from the custom field 
+                'orderby' => 'meta_value_num',//came from the value of the custom field
                 'order' => 'ASC',
                 'meta_query' => array(
                     array(
