@@ -1,6 +1,6 @@
 For example, if we want to add a date of the next event, we can create a space to add that information if WordPress does not allow that by default 
 
-## Add customs fields
+## Add customs fields old and bad way 
 
 So in your file that contains the custom post type and update this line
 
@@ -44,7 +44,32 @@ and activate this
 You will see something like this 
 ![image](https://user-images.githubusercontent.com/43184649/227851711-25bdcdbc-ae4d-4f6f-a64d-40296bcfab02.png)
 
-**There are two options to add customs fields:**
+## There are two options more efficient to add customs fields
 
-**Advanced Custom Fields (ACF)**
-**CMB2 (Custom Metaboxes 2)**
+### Advanced Custom Fields (ACF)
+if you added this **custom-fields** before just delete from the custom post type register array 
+
+```
+    function university_post_types() {
+      register_post_type('here_name_of_the_custom_post_type_to_register', array(
+        'show_in_rest' => true,
+        'supports' => array('title', 'editor', 'excerpt'),
+        'rewrite' => array('slug' => 'name_of_the_custom_post_IN_PLURAL'),
+        'has_archive' => true,
+        'public' => true,
+        'show_in_rest' => true,
+        'labels' => array(
+          'name' => 'here_name_of_the_custom_post_type_to_wordpress_dashboard',
+          'add_new_item' => 'Add New something',
+          'edit_item' => 'Edit something',
+          'all_items' => 'All something',
+          'singular_name' => 'something'
+        ),
+        'menu_icon' => 'dashicons-calendar'
+      ));
+    }
+     
+    add_action('init', 'university_post_types');
+```
+
+CMB2 (Custom Metaboxes 2)
