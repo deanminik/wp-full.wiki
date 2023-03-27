@@ -130,6 +130,7 @@ Create an archive file like **archive-event.php** and you can use this code.
 ```
 
 ## Extract excerpt
+https://github.com/deanminik/wp-full/commit/e6dce7563ad591f6ce781bfc805968335cb09329#diff-b4536d49e39d18a20d66da09fe075ea370c9ab17352b3188a13e873399ee8b60
 
 ![image](https://user-images.githubusercontent.com/43184649/227845710-0c1a4279-2bea-4230-a99e-5fd5853b877e.png)
 ![image](https://user-images.githubusercontent.com/43184649/227845796-ac1f6cf5-af74-4412-9b58-e3e67c576bbc.png)
