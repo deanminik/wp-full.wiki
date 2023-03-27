@@ -1,5 +1,7 @@
 For example, if we want to add a date of the next event, we can create a space to add that information if WordPress does not allow that by default 
 
+## Add customs fields
+
 So in your file that contains the custom post type and update this line
 
 **'supports' => array('title', 'editor', 'excerpt', 'custom-fields'),** adding custom-fields
@@ -42,3 +44,7 @@ and activate this
 You will see something like this 
 ![image](https://user-images.githubusercontent.com/43184649/227851711-25bdcdbc-ae4d-4f6f-a64d-40296bcfab02.png)
 
+**There are two options to add customs fields:**
+
+**Advanced Custom Fields (ACF)**
+**CMB2 (Custom Metaboxes 2)**
