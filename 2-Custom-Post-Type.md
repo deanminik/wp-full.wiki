@@ -11,6 +11,8 @@ We can add this code into functions.php but the best way is to create a folder i
 ``` 
     function university_post_types() {
       register_post_type('here_name_of_the_custom_post_type_to_register', array(
+        'show_in_rest' => true,
+        'supports' => array('title', 'editor', 'excerpt'),
         'rewrite' => array('slug' => 'name_of_the_custom_post_IN_PLURAL'),
         'has_archive' => true,
         'public' => true,
