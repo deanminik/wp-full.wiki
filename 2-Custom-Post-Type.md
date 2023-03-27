@@ -123,6 +123,11 @@ Create an archive file like **archive-event.php** and you can use this code.
 
 ## Extract excerpt
 
+![image](https://user-images.githubusercontent.com/43184649/227845710-0c1a4279-2bea-4230-a99e-5fd5853b877e.png)
+![image](https://user-images.githubusercontent.com/43184649/227845796-ac1f6cf5-af74-4412-9b58-e3e67c576bbc.png)
+
+
+
 ```
 <p><?php if (has_excerpt()) {
         echo get_the_excerpt();
