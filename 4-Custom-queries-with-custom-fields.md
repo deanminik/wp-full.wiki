@@ -26,8 +26,10 @@ this code can used in specific pages
 ```
 
 ## Archive manipulation query 
-this code in **function.php ** is to manipulate archive pages 
+this code in **function.php** is to manipulate archive pages 
+
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7440942#overview
+
 https://github.com/deanminik/wp-full/commit/d59fd52966d95f3dd156e961a901e6b7e01ea175#diff-9f7b36ef973cce9f731a9699dc2f35729a947d95fd95c7adbe9ee3d03fd2e448
 ```
 function university_adjust_queries($query)
