@@ -90,5 +90,9 @@ https://wordpress.org/plugins/advanced-custom-fields/
 
 #### Call the value of the custom field value 
 
-
+```
+  $eventDate = new DateTime(get_field('event_date'));
+  echo $eventDate->format('M'); ?></span>
+  <span class="event-summary__day"><?php echo $eventDate->format('d'); ?></span>
+```
 CMB2 (Custom Metaboxes 2)
