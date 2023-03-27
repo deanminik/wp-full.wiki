@@ -78,5 +78,6 @@ https://wordpress.org/plugins/advanced-custom-fields/
 **Important** For local installations like xammp if the plugin is asking for username and password of your server just add local, root and empty passw
 ![image](https://user-images.githubusercontent.com/43184649/227860151-075e3f07-64e3-47a9-b5e6-56ed9f524c29.png)
 
+**If that didn't work use your linux or windows user and password**
 
 CMB2 (Custom Metaboxes 2)
