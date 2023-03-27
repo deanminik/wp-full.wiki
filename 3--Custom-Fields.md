@@ -47,6 +47,8 @@ You will see something like this
 ## There are two options more efficient to add customs fields
 https://github.com/deanminik/wp-full/commit/51a3ce5b6c2c782e6b3c7ee434084279e1652ac2
 
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7356484#overview
+
 ### Advanced Custom Fields (ACF)
 if you added this **custom-fields** before just delete from the custom post type register array 
 
