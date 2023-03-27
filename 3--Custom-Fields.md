@@ -28,3 +28,13 @@ like this:
      
     add_action('init', 'university_post_types');
 ```
+
+Then go to this option
+
+![image](https://user-images.githubusercontent.com/43184649/227851399-d3a2aefb-62a6-4fb2-b692-3ef7970d2fd5.png)
+
+![image](https://user-images.githubusercontent.com/43184649/227851471-64ffe781-f8f9-4775-9105-d135777808a3.png)
+
+and activate this 
+
+![image](https://user-images.githubusercontent.com/43184649/227851555-773f3446-3cc0-4a30-b137-5070b282d118.png)
