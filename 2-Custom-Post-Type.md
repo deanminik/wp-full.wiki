@@ -33,6 +33,9 @@ We can add this code into functions.php but the best way is to create a folder i
 ```
 and you will get this. 
 
+**'show_in_rest' => true,**
+This is to activate modern blocks editor that it is support it by javascript 
+
 ![image](https://user-images.githubusercontent.com/43184649/227759659-59ec5682-4390-4e91-a1e0-1400a9b73f62.png)
 
 ## Call a Custom Post Type
