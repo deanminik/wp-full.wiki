@@ -10,7 +10,7 @@ like this:
     function university_post_types() {
       register_post_type('here_name_of_the_custom_post_type_to_register', array(
         'show_in_rest' => true,
-        'supports' => array('title', 'editor', 'excerpt'),
+        'supports' => array('title', 'editor', 'excerpt', 'custom-fields'),
         'rewrite' => array('slug' => 'name_of_the_custom_post_IN_PLURAL'),
         'has_archive' => true,
         'public' => true,
