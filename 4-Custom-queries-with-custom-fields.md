@@ -20,5 +20,6 @@ Useful to call posts or pages in a custom way combined with a while loop
             ));
             while ($homepageEvents->have_posts()) {
                 $homepageEvents->the_post();
+             
             }
 ```
