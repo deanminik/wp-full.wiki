@@ -8,3 +8,6 @@ This automatically related the page with template
 
 https://github.com/deanminik/wp-full/commit/1f1e5a0cfeb41640867bb54f4c505d4ec4d17af5#diff-ef2a89db18f3daa8bbc74c9986114689a38478aba868ebb07097489193f4dd90
 
+![image](https://user-images.githubusercontent.com/43184649/228127240-4fdb7dd3-6c1c-4b84-84b1-4c56597a9562.png)
+
+
