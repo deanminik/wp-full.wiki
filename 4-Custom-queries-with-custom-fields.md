@@ -54,3 +54,5 @@ add_action('pre_get_posts', 'university_adjust_queries');
 ```
 
 ![image](https://user-images.githubusercontent.com/43184649/228090751-d80eabf1-01fb-47cb-8242-278786150565.png)
+
+
