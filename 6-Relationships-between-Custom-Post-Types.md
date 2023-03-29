@@ -62,11 +62,42 @@ Remember the **WordPress dashboard/setting/permalink and save.** and refresh to 
 
 To see more parameters of register_post_type visit this website: https://developer.wordpress.org/reference/functions/register_post_type/ try to see the entire page, there are a lot and also the comments from users help 
 
-So for example, we have this event 
+**So for example, we have this event.**
 
 ![image](https://user-images.githubusercontent.com/43184649/228669233-24c8ac3c-add4-48e6-a77c-8770b63549e1.png)
 
 Go to custom fields. 
-Create a new field group.
+
+Create a new field group with this name for example **Related Program** 
+
+Add a new field like this.
+
+![image](https://user-images.githubusercontent.com/43184649/228670231-75fe9835-be3b-42f8-98b9-1b943fa1f6ea.png)
+
+the next options are important.
+
+Select the custom post type.
+
+![image](https://user-images.githubusercontent.com/43184649/228670605-7d0811ed-e5ce-4850-8fbf-f8c4e8cacb35.png)
+![image](https://user-images.githubusercontent.com/43184649/228670734-315635be-1a46-46bd-a601-0fb145258565.png)
+
+Select where you want to add this custom field. 
+
+![image](https://user-images.githubusercontent.com/43184649/228670958-95320c31-82f0-4875-b931-7265c50eca9d.png)
+
+So if you go to any event post and scroll down you will see the custom field like this. Calling the Custom post type with the posts you have created
+![image](https://user-images.githubusercontent.com/43184649/228671396-91133014-f570-49fc-976d-7a6258ed4586.png)
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
