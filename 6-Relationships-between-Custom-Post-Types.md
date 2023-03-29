@@ -127,6 +127,10 @@ And at the same time you can do the same for the progra single page si this cust
                     'value' => '"' . get_the_ID() . '"'
                 )
 ```
+
+![image](https://user-images.githubusercontent.com/43184649/228685183-5ffc32b4-1be0-47e7-b1e6-4ead1589b150.png)
+
+
 See for more details here. 
 https://github.com/deanminik/wp-full/commit/8f911792ab31ab7ccbbeabc01db5882c9488b0df#diff-83fea5473fccfc947e397a4d9abdc9a96d9acb39187b8c8248a222bb5cee3832
  
