@@ -135,4 +135,6 @@ See for more details here.
 https://github.com/deanminik/wp-full/commit/8f911792ab31ab7ccbbeabc01db5882c9488b0df#diff-83fea5473fccfc947e397a4d9abdc9a96d9acb39187b8c8248a222bb5cee3832
  
 
+If add more relationships post and and your are missing the ID
 
+see this commit 
