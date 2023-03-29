@@ -89,10 +89,7 @@ So if you go to any event post and scroll down you will see the custom field lik
 ![image](https://user-images.githubusercontent.com/43184649/228671396-91133014-f570-49fc-976d-7a6258ed4586.png)
 
 
-
-
-
-
+## Displaying relationships
 
 
 
