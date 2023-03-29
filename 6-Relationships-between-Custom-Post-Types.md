@@ -89,7 +89,31 @@ So if you go to any event post and scroll down you will see the custom field lik
 ![image](https://user-images.githubusercontent.com/43184649/228671396-91133014-f570-49fc-976d-7a6258ed4586.png)
 
 
-## Displaying relationships
+## Displaying relationships in a single custom post 
+
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7466254#overview
+
+https://github.com/deanminik/wp-full/commit/8f911792ab31ab7ccbbeabc01db5882c9488b0df
+
+Go to single-custom.php like single-event.php.
+
+Search for a place inside the file to show the content with the relationship and add this code 
+
+```
+<?php
+$relatedPrograms = get_field('related_programs');//related_programs cam from custom field name 
+//Also related_programs is a array of content 
+
+if ($relatedPrograms) { //has something yes -> true, no -> false 
+    echo '<h2 class="headline headline--medium">Related Program(s)</h2>';
+    echo '<ul class="link-list min-list">';
+    foreach ($relatedPrograms as $program) { ?> 
+        <li><a href="<?php echo get_the_permalink($program); ?>"><?php echo get_the_title($program); ?></a></li>
+<?php }
+    echo '</ul>';
+}
+?>
+```
 
 
 
