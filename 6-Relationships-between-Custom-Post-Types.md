@@ -54,7 +54,7 @@ function university_post_types()
 add_action('init', 'university_post_types');
 
 ```
-Then create the **single-name-of-the-new-post-type.php** or **custom-archive.php** follow the steps in wiki **2 custom post type **
+Then create the **single-name-of-the-new-post-type.php** or **custom-archive.php** or follow the steps in wiki **2 custom post type **
 
 **Important**
 
