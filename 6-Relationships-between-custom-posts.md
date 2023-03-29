@@ -56,5 +56,5 @@ add_action('init', 'university_post_types');
 
 Remember if you add a new parameter inside the array you need to go to the WordPress dashboard/setting/permalink and save.
 
-To see more parameters of register_post_type visit this website: https://developer.wordpress.org/reference/functions/register_post_type/
+To see more parameters of register_post_type visit this website: https://developer.wordpress.org/reference/functions/register_post_type/ try to see the entire page, there are a lot and also the comments from users help 
 
