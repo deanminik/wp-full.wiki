@@ -1,7 +1,13 @@
 WordPress by default offers **Post and Pages** but with custom post types, we can add more than them, like pets, teachers etc 
 https://github.com/deanminik/wp-full/commit/2fbeea963266152084e947c57c3f5cfdc3992273
 
+**More parameters**
+
 To see more parameters of register_post_type visit this website: https://developer.wordpress.org/reference/functions/register_post_type/ try to see the entire page, there are a lot and also the comments from users help 
+
+**Icons**
+
+https://developer.wordpress.org/resource/dashicons/#camera-alt
 
 In this case, we are going to add examples like: 
 events
