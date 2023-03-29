@@ -118,7 +118,17 @@ if ($relatedPrograms) { //has something yes -> true, no -> false
 ![image](https://user-images.githubusercontent.com/43184649/228681689-5ea82b7f-df3e-4dc3-9bdd-b4a786bb7833.png)
 
 
+And at the same time you can do the same for the progra single page si this custom query.
 
+```
+   array(
+                    'key' => 'related_programs',
+                    'compare' => 'LIKE', //contains the id of the currently post 
+                    'value' => '"' . get_the_ID() . '"'
+                )
+```
+See for more details here. 
+https://github.com/deanminik/wp-full/commit/8f911792ab31ab7ccbbeabc01db5882c9488b0df#diff-83fea5473fccfc947e397a4d9abdc9a96d9acb39187b8c8248a222bb5cee3832
  
 
 
