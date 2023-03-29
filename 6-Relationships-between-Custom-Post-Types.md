@@ -138,3 +138,9 @@ https://github.com/deanminik/wp-full/commit/8f911792ab31ab7ccbbeabc01db5882c9488
 If add more relationships post and and your are missing the ID
 
 see this commit 
+
+https://github.com/deanminik/wp-full/commit/8fdd27f77331982b419a92401b89c0beab094add#diff-b4536d49e39d18a20d66da09fe075ea370c9ab17352b3188a13e873399ee8b60
+
+And watch this video **Professors Post Type** more and less in the minute 15 
+
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7484308#overview
