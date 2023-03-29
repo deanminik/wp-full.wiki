@@ -115,7 +115,7 @@ if ($relatedPrograms) { //has something yes -> true, no -> false
 ?>
 ```
 
-
+![image](https://user-images.githubusercontent.com/43184649/228681689-5ea82b7f-df3e-4dc3-9bdd-b4a786bb7833.png)
 
 
 
