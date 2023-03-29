@@ -1,0 +1,60 @@
+For example, if we have some events and we want to relate it to some topic or program you should do this: 
+
+https://github.com/deanminik/wp-full/commit/b5d6e427c7e32d1f45df89ffa138798de6efd359#diff-b4536d49e39d18a20d66da09fe075ea370c9ab17352b3188a13e873399ee8b60
+
+![image](https://user-images.githubusercontent.com/43184649/228649000-2ed8bf59-7b1e-485a-8a2e-e8050cb3206e.png)
+
+Go to the file in which you have registered the custom post types
+wp-content/mu-plugins/name-post-types.php.
+If there are other posts just add the new one below.
+
+Like this:
+
+```
+<?php
+function university_post_types()
+{   //EVENT POST TYPE
+    register_post_type('event', array(
+        'show_in_rest' => true,
+        'supports' => array('title', 'editor', 'excerpt'),
+        'rewrite' => array('slug' => 'events'),
+        'has_archive' => true,
+        'public' => true, //add a space in the dashboard call posts but the url will be called event
+        'labels' => array(
+            'name' => 'Events', //to change post to event in the dashboard 
+            'add_new_item' => 'Add a new event',
+            'edit_item' => 'Edit event',
+            'all_items' => 'All Events',
+            'singular_name' => 'Event'
+        ),
+        'menu_icon' => 'dashicons-calendar' //https://developer.wordpress.org/resource/dashicons/#location
+
+    ));
+
+    // PROGRAM POST TYPE
+    register_post_type('program', array(
+        'show_in_rest' => true,
+        'supports' => array('title', 'editor'),
+        'rewrite' => array('slug' => 'programs'), //always in plural 
+        'has_archive' => true,
+        'public' => true,
+        'labels' => array(
+            'name' => 'Programs',
+            'add_new_item' => 'Add a new program',
+            'edit_item' => 'Edit program',
+            'all_items' => 'All Programs',
+            'singular_name' => 'Program',
+        ),
+        'menu_icon' => 'dashicons-awards'
+
+    ));
+}
+add_action('init', 'university_post_types');
+
+```
+**Important**
+
+Remember if you add a new parameter inside the array you need to go to the setting-permalink and save.
+
+To see more parameters of register_post_type visit this website: https://developer.wordpress.org/reference/functions/register_post_type/
+
