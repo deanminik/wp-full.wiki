@@ -232,6 +232,10 @@ for img tag you can use
 <img class="professor-card__image" src="<?php the_post_thumbnail_url(); ?>">
 ```
 
+For more details see this commit:
+
+[Adding image (thumbnails), Also using regenerate thumbnails plugin](https://github.com/deanminik/wp-full/commit/4d94dbbdae170f52fde806defc6fefff9bc6420a)
+
 ### wp_trim_words(get_the_content,18)
 ![image](https://user-images.githubusercontent.com/43184649/227438976-9a5d5346-c0ca-4e87-ad4b-1089bdf44c9c.png)
 
