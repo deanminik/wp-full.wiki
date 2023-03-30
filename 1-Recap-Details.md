@@ -219,6 +219,10 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 ## Header and footer
 
 ## PHP WordPress functions 
+
+### the_post_thumbnail();
+To call the image from the post.
+
 ### wp_trim_words(get_the_content,18)
 ![image](https://user-images.githubusercontent.com/43184649/227438976-9a5d5346-c0ca-4e87-ad4b-1089bdf44c9c.png)
 
