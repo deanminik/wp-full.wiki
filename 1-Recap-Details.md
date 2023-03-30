@@ -221,7 +221,16 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 ## PHP WordPress functions 
 
 ### the_post_thumbnail();
-To call the image from the post.
+To call the image from the post. This is for divs and adds inside the content.
+
+``` 
+<div class="one-third"> <?php the_post_thumbnail(); ?></div>
+``` 
+
+for img tag you can use 
+```
+<img class="professor-card__image" src="<?php the_post_thumbnail_url(); ?>">
+```
 
 ### wp_trim_words(get_the_content,18)
 ![image](https://user-images.githubusercontent.com/43184649/227438976-9a5d5346-c0ca-4e87-ad4b-1089bdf44c9c.png)
