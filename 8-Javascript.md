@@ -4,6 +4,8 @@ For example with Node in the **npm** you can find **@wordpress/scripts** package
 
 [Install node, using some dependencies from node](https://github.com/deanminik/wp-full/commit/b787ceb2cc2d6568fe3f375d3f329496189fd74f)
 
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/27482276?start=0#overview
+
 ### Important to install the dependency of node 
 If you have node then 
 ```
