@@ -50,14 +50,19 @@ node --version
 Result In my case -> v14.15.5
 
 so inside of a package js there are dependencies 
+
+```
  "dependencies": {
     "@glidejs/glide": "^3.4.1",
     "@wordpress/scripts": "*",
     "axios": "^0.21.1",
     "normalize.css": "^8.0.1"
   }
+```
+![image](https://user-images.githubusercontent.com/43184649/229322923-b26a172e-808e-489c-be80-b66c1c9d200c.png)
 
-So thats the reason to install using this command 
+Those are to install all those ingredients after installing command 
+
 ```
 npm install 
 ```
