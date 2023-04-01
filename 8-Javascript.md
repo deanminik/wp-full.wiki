@@ -45,16 +45,9 @@ npm install
 ```
 
 If you get an error after use npm install like this 
-npm ERR! code ENOENT
-npm ERR! syscall open
-npm ERR! path /home/lite/Local Sites/testingwordpress/app/public/package.json
-npm ERR! errno -2
-npm ERR! enoent ENOENT: no such file or directory, open '/home/lite/Local Sites/testingwordpress/app/public/package.json'
-npm ERR! enoent This is related to npm not being able to find a file.
-npm ERR! enoent 
 
-npm ERR! A complete log of this run can be found in:
-npm ERR!     /home/lite/.npm/_logs/2022-05-02T01_57_49_406Z-debug-0.log
+![image](https://user-images.githubusercontent.com/43184649/229323354-c23f1e8d-29de-4976-920f-c43672c37bda.png)
+
 
 The solution is you are not inside the folder theme that you are using 
 
