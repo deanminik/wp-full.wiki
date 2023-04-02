@@ -8,20 +8,23 @@ Create a php file and add this code to register
  * Plugin Name: IdeaPro Custom Block
  * Description: Custom block for IdeaPro
  */
-function ideapro_custom_block_script_register() {
-    wp_enqueue_script(
-        'ideapro-custom-block',
-        plugin_dir_url(__FILE__ ).'ideapro-custom-block.js',
-        array( 'wp-blocks', 'wp-i18', 'wp-editor'), true
-    );
-}
-add_action( 'enqueue_block_editor_assets', 'ideapro_custom_block_script_register' );
+
+//Add code to register js file
 ```
 Then create a ideapro-custom-block.js
 
-Go to wordpress to see the plugin 
+Go to WordPress to see the plugin 
 
 ![image](https://user-images.githubusercontent.com/43184649/229328417-5f4cb4c0-a745-4cbc-a2fd-b3aef30abd58.png)
+
+Inside the plugin folder call the node package with 
+
+```
+npm init -y
+
+```
+
+
 
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
