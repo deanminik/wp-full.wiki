@@ -63,10 +63,25 @@ To create the build folder and start reading for changes.
 
 ![image](https://user-images.githubusercontent.com/43184649/229329762-39d1150d-99de-4eb4-9d22-eeaa92a130f2.png)
 
-If you write something in src/index.js that would be replicated in build/index.js. The reason is because we are using react.
+If you write something in src/index.js that would be replicated in build/index.js. The reason that we are using react.
 
 ![image](https://user-images.githubusercontent.com/43184649/229329817-0c83e454-aa79-4e64-8968-8311dbfc5b74.png)
 
+To see your code working we have to register our js file in WordPress so use the PHP file with the name of the plugin folder 
+
+Like this:
+
+```
+function tutsplus_enqueue_custom_js()
+{
+
+    wp_enqueue_script('custom',   plugin_dir_url(__FILE__) . '/build/index.js');
+}
+
+add_action('wp_enqueue_scripts', 'tutsplus_enqueue_custom_js');
+```
+
+So practically src will be your playground 
 
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
