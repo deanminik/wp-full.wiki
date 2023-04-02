@@ -49,6 +49,19 @@ Then use this command to install node packages that with called in our package.j
 npm install
 ```
 ![image](https://user-images.githubusercontent.com/43184649/229324110-fb0b63f5-0863-4be6-b936-d042d2dbecc7.png)
+
+Then create a folder called src and all a file called index.js like this 
+
+![image](https://user-images.githubusercontent.com/43184649/229329722-dc5d45c8-2f43-4d52-b164-e21485da86db.png)
+
+Then run this:
+
+```
+npm start
+```
+To create the build folder and start reading for changes 
+
+
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
 
