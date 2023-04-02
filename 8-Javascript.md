@@ -9,9 +9,8 @@ Create a php file and add this code to register
  * Description: Custom block for IdeaPro
  */
 
-//Add code to register js file
 ```
-Then create a ideapro-custom-block.js
+Then create a ideapro-custom-block.js that's just an example you can call it whatever you want 
 
 Go to WordPress to see the plugin 
 
@@ -43,6 +42,12 @@ also this inside script section:
 this should be like this:
 
 ![image](https://user-images.githubusercontent.com/43184649/229329323-f6ddbe53-20ee-4924-80da-8b533e209097.png)
+
+Then use the command: 
+
+```
+npm start
+```
 
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
