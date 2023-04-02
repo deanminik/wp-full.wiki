@@ -43,12 +43,12 @@ this should be like this:
 
 ![image](https://user-images.githubusercontent.com/43184649/229329323-f6ddbe53-20ee-4924-80da-8b533e209097.png)
 
-Then use the command: 
+Then use this command to install node packages that with called in our package.js it is like a list that we want to use.
 
 ```
-npm start
+npm install
 ```
-
+![image](https://user-images.githubusercontent.com/43184649/229324110-fb0b63f5-0863-4be6-b936-d042d2dbecc7.png)
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
 
