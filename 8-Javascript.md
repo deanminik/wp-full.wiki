@@ -87,9 +87,12 @@ To create the build folder and start reading for changes.
 
 ![image](https://user-images.githubusercontent.com/43184649/229329762-39d1150d-99de-4eb4-9d22-eeaa92a130f2.png)
 
+
 If you write something in src/index.js that would be replicated in build/index.js. The reason that we are using react.
 
 ![image](https://user-images.githubusercontent.com/43184649/229329817-0c83e454-aa79-4e64-8968-8311dbfc5b74.png)
+
+The difference with **npm build** is that build just run once, instead start that is waiting for changes.
 
 To see your code working we have to register our js file in WordPress so use the PHP file with the name of the plugin folder 
 
