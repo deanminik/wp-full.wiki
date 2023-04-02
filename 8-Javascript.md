@@ -1,3 +1,26 @@
+There are libraries to work with WordPress using javascript 
+
+For example with Node in the **npm** you can find **@wordpress/scripts** package 
+
+[Install node, using some dependencies from node](https://github.com/deanminik/wp-full/commit/b787ceb2cc2d6568fe3f375d3f329496189fd74f)
+
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/27482276?start=0#overview
+
+### Important to install the dependency of node 
+ 
+Start introducing the npm package to get all javascript needs 
+https://www.npmjs.com/package/@wordpress/scripts
+or see this manual.
+https://developer.wordpress.org/block-editor/reference-guides/packages/packages-scripts/
+
+
+**If you do not have node.js**
+
+Download the latest or recommended node. 
+
+***
+
+
 Create a new directory in the plugins 
 
 Create a php file and add this code to register
@@ -84,25 +107,7 @@ add_action('wp_enqueue_scripts', 'tutsplus_enqueue_custom_js');
 So practically src will be your playground 
 
 _________________________________________________________________
-There are libraries to work with WordPress using javascript 
 
-For example with Node in the **npm** you can find **@wordpress/scripts** package 
-
-[Install node, using some dependencies from node](https://github.com/deanminik/wp-full/commit/b787ceb2cc2d6568fe3f375d3f329496189fd74f)
-
-https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/27482276?start=0#overview
-
-### Important to install the dependency of node 
- 
-Start introducing the npm package to get all javascript needs 
-https://www.npmjs.com/package/@wordpress/scripts
-or see this manual.
-https://developer.wordpress.org/block-editor/reference-guides/packages/packages-scripts/
-
-
-**If you do not have node.js**
-
-Download the latest or recommended node. 
 
 Every theme has its own package.js
 
