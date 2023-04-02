@@ -59,8 +59,9 @@ Then run this:
 ```
 npm start
 ```
-To create the build folder and start reading for changes 
+To create the build folder and start reading for changes.
 
+![image](https://user-images.githubusercontent.com/43184649/229329762-39d1150d-99de-4eb4-9d22-eeaa92a130f2.png)
 
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
