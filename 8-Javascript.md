@@ -36,7 +36,7 @@ Create a php file and add this code to register
 ```
 Then create a ideapro-custom-block.js that's just an example you can call it whatever you want 
 
-Go to WordPress to see the plugin 
+Go to WordPress to see the plugin, and active it 
 
 ![image](https://user-images.githubusercontent.com/43184649/229328417-5f4cb4c0-a745-4cbc-a2fd-b3aef30abd58.png)
 
@@ -122,5 +122,44 @@ If you save it you will see new files inside de build folder with css files, so 
 
 ![image](https://user-images.githubusercontent.com/43184649/229330748-6c53b827-3afb-4205-87a0-2673ef65bdb3.png)
 
+## Live search 
+If you want to work with live search we need javascript to work here without reloading the page 
+
+![image](https://user-images.githubusercontent.com/43184649/229376763-402a4d30-225a-43f3-8d72-0d75dadbfb40.png)
+
+So create a plugin to do not make a mess with the theme, follow the previous steps if you do not remember. Then inside the src folder, create a new folder called modules.
+
+Create a new file called Search.js we are going to use object-oriented programming so add this code to teste it 
+
+```  
+class Search {
+    constructor() {
+        alert('Search Module Loaded');
+    }
+
+}
+
+export default Search;
+```
+
+Then go to index.js and imported like this 
+
+```
+//Modules 
+
+import Search from "./modules/Search";
+
+// Instantiate a new object using our modules/classes
+
+const search = new Search();
+//Modules 
+
+import Search from "./modules/Search";
+
+// Instantiate a new object using our modules/classes
+
+const search = new Search();
+
+So if you refresh you will see the alert, before refreshing uses the command **npm start** to rebuild the index.js 
 
 
