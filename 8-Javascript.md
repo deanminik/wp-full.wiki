@@ -6,7 +6,7 @@ For example with Node in the **npm** you can find **@wordpress/scripts** package
 
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/27482276?start=0#overview
 
-### Important to install the dependency of node 
+# Important to install the dependency of node 
  
 Start introducing the npm package to get all javascript needs 
 https://www.npmjs.com/package/@wordpress/scripts
