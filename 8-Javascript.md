@@ -39,15 +39,16 @@ npm install
 ![image](https://user-images.githubusercontent.com/43184649/229324110-fb0b63f5-0863-4be6-b936-d042d2dbecc7.png)
 
 
+If your package js does not have this scripts:
+![image](https://user-images.githubusercontent.com/43184649/229324231-8b7f5ed2-a316-4f47-8daf-6a6bcf8bdf70.png)
+
+add it 
 
 If you get an error after use npm install like this 
 
 ![image](https://user-images.githubusercontent.com/43184649/229323354-c23f1e8d-29de-4976-920f-c43672c37bda.png)
 
-If your package js does not have this scripts:
-![image](https://user-images.githubusercontent.com/43184649/229324231-8b7f5ed2-a316-4f47-8daf-6a6bcf8bdf70.png)
 
-add it 
 
 The solution is you are not inside the folder theme that you are using 
 
