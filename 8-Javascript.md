@@ -10,6 +10,9 @@ https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/l
  
 Start introducing the npm package to get all javascript needs 
 https://www.npmjs.com/package/@wordpress/scripts
+or see this manual.
+https://developer.wordpress.org/block-editor/reference-guides/packages/packages-scripts/
+
 
 **If you do not have node.js**
 
