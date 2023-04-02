@@ -123,6 +123,13 @@ If you save it you will see new files inside de build folder with css files, so 
 ![image](https://user-images.githubusercontent.com/43184649/229330748-6c53b827-3afb-4205-87a0-2673ef65bdb3.png)
 
 ## Live search 
+
+for more details follow this
+
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7740996#overview
+
+[Search functions in js](https://github.com/deanminik/wp-full/commit/63ed00de1838af85cfd219ce1bdb976af5c2b346)
+
 If you want to work with live search we need javascript to work here without reloading the page 
 
 ![image](https://user-images.githubusercontent.com/43184649/229376763-402a4d30-225a-43f3-8d72-0d75dadbfb40.png)
@@ -157,5 +164,7 @@ const search = new Search();
 So if you refresh you will see the alert, before refreshing uses the command **npm start** to rebuild the index.js 
 
 ![image](https://user-images.githubusercontent.com/43184649/229377316-5e2cb49e-84f0-4e4a-86b7-0f797b8b43cc.png)
+
+
 
 
