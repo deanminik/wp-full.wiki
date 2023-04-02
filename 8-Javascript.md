@@ -117,4 +117,7 @@ import "../css/style.scss";
 ```
 If you save it you will see new files inside de build folder with css files, so just add the code to register the css in the php file of the plugin 
 
+![image](https://user-images.githubusercontent.com/43184649/229330748-6c53b827-3afb-4205-87a0-2673ef65bdb3.png)
+
+
 
