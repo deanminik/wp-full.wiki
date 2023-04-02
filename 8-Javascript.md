@@ -20,6 +20,7 @@ Download the latest or recommended node.
 
 ***
 
+## Follow these steps
 
 Create a new directory in the plugins 
 
@@ -104,52 +105,9 @@ function tutsplus_enqueue_custom_js()
 add_action('wp_enqueue_scripts', 'tutsplus_enqueue_custom_js');
 ```
 
-So practically src will be your playground 
+So practically src will be your playground.
 
-_________________________________________________________________
+**With this kind of package you can work with scss, css to see changes**
 
-
-Every theme has its own package.js
-
-So inside of a package js there are dependencies, add these ones:
-this one    "@wordpress/scripts": "*" is the most important because this will come from this https://www.npmjs.com/package/@wordpress/scripts after installation 
-
-```
- "dependencies": {
-    "@glidejs/glide": "^3.4.1",
-    "@wordpress/scripts": "*",
-    "axios": "^0.21.1",
-    "normalize.css": "^8.0.1"
-  }
-```
-![image](https://user-images.githubusercontent.com/43184649/229322923-b26a172e-808e-489c-be80-b66c1c9d200c.png)
-
-Then use this command to install node packages that with called in our package.js it is like a list that we want to use.
-
-```
-npm install 
-```
-
-![image](https://user-images.githubusercontent.com/43184649/229324110-fb0b63f5-0863-4be6-b936-d042d2dbecc7.png)
-
-
-If your package js does not have these scripts, add it. 
-![image](https://user-images.githubusercontent.com/43184649/229324231-8b7f5ed2-a316-4f47-8daf-6a6bcf8bdf70.png)
-
-
-If you get an error after use npm install like this 
-
-![image](https://user-images.githubusercontent.com/43184649/229323354-c23f1e8d-29de-4976-920f-c43672c37bda.png)
-
-
-
-The solution is you are not inside the folder theme that you are using 
-
-Then npm run start 
-This will be listening to your new code,  in src directory in index.js add a alert  you can see the changes in your terminal.
-
-When you save it this will build in the build directory for production. Important -> you do not edit the build directory 
-
-To stop just ctrl c  
 
 
