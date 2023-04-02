@@ -156,4 +156,6 @@ const search = new Search();
 ```
 So if you refresh you will see the alert, before refreshing uses the command **npm start** to rebuild the index.js 
 
+![image](https://user-images.githubusercontent.com/43184649/229377316-5e2cb49e-84f0-4e4a-86b7-0f797b8b43cc.png)
+
 
