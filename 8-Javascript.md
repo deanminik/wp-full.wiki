@@ -24,7 +24,25 @@ npm init -y
 
 ```
 
+In the package js add this code: 
 
+```
+"dependencies": {
+    "@glidejs/glide": "^3.4.1",
+    "@wordpress/scripts": "*",
+    "axios": "^0.21.1",
+    "normalize.css": "^8.0.1"
+  }
+```
+
+also this inside script section:
+```
+ "start": "wp-scripts start",
+ "build": "wp-scripts build"
+```
+this should be like this:
+
+![image](https://user-images.githubusercontent.com/43184649/229329323-f6ddbe53-20ee-4924-80da-8b533e209097.png)
 
 _________________________________________________________________
 There are libraries to work with WordPress using javascript 
