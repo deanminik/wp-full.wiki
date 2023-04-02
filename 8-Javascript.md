@@ -109,5 +109,12 @@ So practically src will be your playground.
 
 **With this kind of package you can work with scss, css to see changes**
 
+## Add CSS files
+Create a directory like css and inside add scss files you want, then add this code into your src/index.js
+
+```
+import "../css/style.scss";
+```
+If you save it you will see new files inside de build folder with css files, so just add the code to register the css in the php file of the plugin 
 
 
