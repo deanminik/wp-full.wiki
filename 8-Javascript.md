@@ -152,14 +152,8 @@ import Search from "./modules/Search";
 // Instantiate a new object using our modules/classes
 
 const search = new Search();
-//Modules 
 
-import Search from "./modules/Search";
-
-// Instantiate a new object using our modules/classes
-
-const search = new Search();
-
+```
 So if you refresh you will see the alert, before refreshing uses the command **npm start** to rebuild the index.js 
 
 
