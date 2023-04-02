@@ -78,7 +78,7 @@ Then create a folder called src and all a file called index.js like this
 
 ![image](https://user-images.githubusercontent.com/43184649/229329722-dc5d45c8-2f43-4d52-b164-e21485da86db.png)
 
-Then run this:
+Then run this: **Use it every time you stop the terminal**
 
 ```
 npm start
