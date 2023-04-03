@@ -1,4 +1,5 @@
 ## Endpoints
+https://developer.wordpress.org/rest-api/
 
 **xampp**
 
