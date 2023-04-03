@@ -1,3 +1,17 @@
+## Endpoints
+
+**xampp**
+
+http://localhost/wpfull/wp-json/wp/v2/posts
+
+http://localhost/wpfull/wp-json/wp/v2/pages
+
+or
+
+http://localhost:port/wp-json/wp/v2/posts
+
+
+
 ## 404 error in xampp server
 
 If you have an error like this:
