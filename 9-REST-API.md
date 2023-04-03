@@ -15,6 +15,9 @@ http://localhost:port/wp-json/wp/v2/posts
 #### Show the most recent posts 
 https://conape.go.cr/wp-json/wp/v2/posts?per_page=2
 
+See here for more examples:
+https://developer.wordpress.org/rest-api/using-the-rest-api/pagination/
+
 ## 404 error in xampp server
 
 If you have an error like this:
