@@ -19,7 +19,7 @@ If you get this message, that means you have to search or create in case you do 
 
 Go to: /opt/lampp/htdocs/
 
-![image](https://user-images.githubusercontent.com/43184649/229582074-392e1c2a-ba97-4e35-adc0-5fb7b2d10f0f.png)
+![image](https://user-images.githubusercontent.com/43184649/229582805-9f6c3859-d586-47c7-9d71-a4fc9b40907b.png)
 
 open .htaccess and add the code that WordPress creates for you.
 
