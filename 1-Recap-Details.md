@@ -220,6 +220,31 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 
 ## PHP WordPress functions 
 
+### Share variables of WordPress in javascript files
+Go to a function.php of your theme or main php file of your plugin folder and add this code:
+
+```
+function randomname()
+{
+    wp_enqueue_script('custom_js',   plugin_dir_url(__FILE__) . '/build/index.js');
+
+    //This is how you pass PHP variables to your JavaScript files
+    wp_localize_script('custom_js', 'fromPhpFileWithVariablesToShareInJsFiles', array(
+        'root_url' => get_site_url()
+    ));
+}
+
+add_action('wp_enqueue_scripts', 'randomname');
+```
+You can add as many properties inside the array as you need it.
+
+Then go to the respective js file that you named in the  wp_enqueue_script and use the variables, for example, calling the endpoint:
+
+```
+ fetch(fromPhpFileWithVariablesToShareInJsFiles.root_url + '/wp-json/wp/v2/posts?search=' + this.searchFieldInput.value)
+```
+Useful if you do not want to hard code the domain 
+
 ### the_post_thumbnail();
 To call the image from the post. This is for divs and adds inside the content.
 
