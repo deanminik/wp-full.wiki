@@ -10,7 +10,10 @@ or
 
 http://localhost:port/wp-json/wp/v2/posts
 
+### Adding parameter 
 
+#### Show the most recent posts 
+https://conape.go.cr/wp-json/wp/v2/posts?per_page=2
 
 ## 404 error in xampp server
 
