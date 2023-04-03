@@ -166,11 +166,33 @@ So if you refresh you will see the alert, before refreshing uses the command **n
 ![image](https://user-images.githubusercontent.com/43184649/229377316-5e2cb49e-84f0-4e4a-86b7-0f797b8b43cc.png)
 
 
-![image](https://user-images.githubusercontent.com/43184649/229379876-6ae4a640-9de9-4bae-a94c-cba0712c0e07.png)
-
 https://github.com/deanminik/wp-full/blob/63ed00de1838af85cfd219ce1bdb976af5c2b346/wp-content/themes/fictional-university-theme/src/modules/Search.js
 
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7741004#overview
+
+In this case I will use javascript instead jquery 
+
+index.js
+
+```
+import "../css/style.scss";
+
+//Modules 
+
+import Search from "./modules/Search";
+
+// Instantiate a new object using our modules/classes
+
+window.addEventListener("DOMContentLoaded", function () {
+   // Wrap the code that creates the Search object in a window.addEventListener("DOMContentLoaded", ...) 
+   //event listener to ensure that the DOM is fully loaded before the code is executed.
+    const search = new Search();
+});
+
+```
+
+Search js
+```
 
 
 
