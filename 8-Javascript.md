@@ -172,9 +172,10 @@ https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/l
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7742838?start=60#overview
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7837908#questions/11735072
 
-###Steps
+### Steps
 
 Create the HTML elements like the input field inside the PHP file that you would like to show to receive inputs and show outputs. For example footer, header, etc 
+
 ```
 <div class="search-overlay">
 	<div class="search-overlay__top">
@@ -191,7 +192,7 @@ Create the HTML elements like the input field inside the PHP file that you would
 	</div>
 </div>
 ```
-In the index.js add this code
+**In the index.js add this code**
 
 ```
 import "../css/style.scss";
@@ -217,7 +218,7 @@ https://www.cssportal.com/css-loader-generator/
 
 https://loading.io/css/
 
-Here is the code of this example, create the css folder and inside the scss file 
+**Here is the code of this example, create the css folder and inside the scss file **
 ```
 .lds-ripple {
     display: inline-block;
@@ -273,6 +274,8 @@ also the HTML for the spinners used in the search.js with innerHTML function. Se
 div class="lds-ripple"><div></div><div></div></div>
 ```
 
+**From the Search.js**
+
 In this part of the js file in this function **getResult** This is an example in a **Synchronous** way and this is a bad way because the request will be low to make two requests waiting to complete
  
 ```
@@ -305,6 +308,134 @@ In this part of the js file in this function **getResult** This is an example in
   }
 ```
 
+In this part of the js file in this function **getResult** This is an example in an **Asynchronous** best way 
 
+```
+getResults() {
 
+    // Fetch posts and pages with search query
+    
+    const posts_getJSON = fetch(`https://conape.go.cr/wp-json/wp/v2/posts?search=${this.searchFieldInput.value}`).then(response => response.json());
+    const pages_getJSON = fetch(`https://conape.go.cr/wp-json/wp/v2/pages?search=${this.searchFieldInput.value}`).then(response => response.json());
+
+    // Wait for both promises to resolve before continuing
+    Promise.all([posts_getJSON, pages_getJSON]).then(([posts, pages]) => {
+      // Combine posts and pages into one array
+      const combineResults = posts.concat(pages);
+
+      // Set the HTML content of the results div with a template literal
+
+      //Note:we are using "map" to make a new version of the array from the result from the endpoint
+      this.resultsDiv.innerHTML = `
+      <h2 class="search-overlay__section-title">General Information</h2>
+      ${combineResults.length ? '<ul class="link-list min-list">' : '<p>No general information matches that search </p>'}  
+      ${combineResults.map(item => `<li><a href="${item.link}">${item.title.rendered}</a></li>`).join('')}
+      ${combineResults.length ? '</ul>' : ''}
+    `;
+
+      // Hide the spinner
+      this.isSpinnerVisible = false;
+    }).catch(() => {
+      // If there's an error, show an error message in the results div
+      this.resultsDiv.innerHTML = '<p>Unexpected error; please try again</p>';
+    });
+
+  }
+
+```
+
+**Know this is the complete Search.js**
+
+```
+// 1. Class declaration and constructor
+// This class represents a search functionality and its constructor initializes all the necessary properties and elements that the search feature will need.
+
+class Search {
+  constructor() {
+    // This property references the search input field by its ID, "search-term".
+    this.searchFieldInput = document.querySelector("#search-term");
+    // This method binds the "typingLogic" method to the "keyup" event of the search input field.
+    this.events();
+    // This property holds a reference to the timer used to avoid making server requests on every keydown event.
+    this.typingTimer;
+    // This property references the search results div by its ID, "search-overlay__results".
+    this.resultsDiv = document.querySelector("#search-overlay__results");
+    // This property keeps track of whether the spinner animation is currently visible or not.
+    this.isSpinnerVisible = false;
+    // This property stores the previous value of the search input field to compare it to the current value and avoid unnecessary requests.
+    this.previousValue;
+  }
+
+  // 2. Events
+  // This method binds the "typingLogic" method to the "keyup" event of the search input field.
+  events() {
+    this.searchFieldInput.addEventListener("keyup", this.typingLogic.bind(this));
+  }
+
+  // 3. Methods
+  // This method handles the logic of the search functionality based on the user input and makes the necessary requests to the server.
+  typingLogic() {
+    if (this.searchFieldInput.value != this.previousValue) {
+      clearTimeout(this.typingTimer); //This reset the timer instead sending request to our server every time we active the event keydown
+      if (this.searchFieldInput.value) {
+        if (!this.isSpinnerVisible) {
+          // This displays the spinner animation when the user is typing in the search input field.
+          this.resultsDiv.innerHTML = '<div class="lds-ripple"><div></div><div></div></div>';
+          this.isSpinnerVisible = true;
+        }
+        // This sets a timer to delay the server request to avoid making it on every key press.
+        this.typingTimer = setTimeout(this.getResults.bind(this), 2000);
+      } else {
+        // This clears the search results and hides the spinner animation if the user clears the search input field.
+        this.resultsDiv.innerHTML = '';
+        this.isSpinnerVisible = false;
+      }
+    }
+    // This updates the previousValue property with the current value of the search input field to compare it to the next input.
+    this.previousValue = this.searchFieldInput.value;
+  }
+
+  // This method makes the server request and displays the search results.
+  getResults() {
+
+    // Fetch posts and pages with search query
+    
+    //External Domain https://conape.go.cr/
+    const posts_getJSON = fetch(`https://conape.go.cr/wp-json/wp/v2/posts?search=${this.searchFieldInput.value}`).then(response => response.json());
+    const pages_getJSON = fetch(`https://conape.go.cr/wp-json/wp/v2/pages?search=${this.searchFieldInput.value}`).then(response => response.json());
+    
+    //Internal Domain 
+    // const posts_getJSON = fetch(`${fromPhpFileWithVariablesToShareInJsFiles.root_url}/wp-json/wp/v2/posts?search=${this.searchFieldInput.value}`).then(response => response.json());
+    // const pages_getJSON = fetch(`${fromPhpFileWithVariablesToShareInJsFiles.root_url}/wp-json/wp/v2/pages?search=${this.searchFieldInput.value}`).then(response => response.json());
+
+    // Wait for both promises to resolve before continuing
+    Promise.all([posts_getJSON, pages_getJSON]).then(([posts, pages]) => {
+      // Combine posts and pages into one array
+      const combineResults = posts.concat(pages);
+
+      // Set the HTML content of the results div with a template literal
+
+      //Note:we are using "map" to make a new version of the array from the result from the endpoint
+      this.resultsDiv.innerHTML = `
+      <h2 class="search-overlay__section-title">General Information</h2>
+      ${combineResults.length ? '<ul class="link-list min-list">' : '<p>No general information matches that search </p>'}  
+      ${combineResults.map(item => `<li><a href="${item.link}">${item.title.rendered}</a></li>`).join('')}
+      ${combineResults.length ? '</ul>' : ''}
+    `;
+
+      // Hide the spinner
+      this.isSpinnerVisible = false;
+    }).catch(() => {
+      // If there's an error, show an error message in the results div
+      this.resultsDiv.innerHTML = '<p>Unexpected error; please try again</p>';
+    });
+
+  }
+
+}
+
+// This exports the Search class to be used in other modules.
+export default Search;
+
+```
 
