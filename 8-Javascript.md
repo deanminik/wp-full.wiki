@@ -218,6 +218,7 @@ https://www.cssportal.com/css-loader-generator/
 https://loading.io/css/
 
 Here is the code of this example, create the css folder and inside the scss file 
+```
 .lds-ripple {
     display: inline-block;
     position: relative;
@@ -266,8 +267,13 @@ Here is the code of this example, create the css folder and inside the scss file
   }
 
 ```
+also the HTML for the spinners used in the search.js with innerHTML function. See the Search.js for more details to understand how it works 
 
-In this part of the js file in this function **getResult** This is an example in a **Synchronous** way and this is a bad way because the request will be low to make two request waiting to complete
+``` 
+div class="lds-ripple"><div></div><div></div></div>
+```
+
+In this part of the js file in this function **getResult** This is an example in a **Synchronous** way and this is a bad way because the request will be low to make two requests waiting to complete
  
 ```
   getResults() {
