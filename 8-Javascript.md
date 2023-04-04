@@ -123,6 +123,8 @@ If you save it you will see new files inside de build folder with css files, so 
 ![image](https://user-images.githubusercontent.com/43184649/229330748-6c53b827-3afb-4205-87a0-2673ef65bdb3.png)
 
 ## Live search 
+![Untitled design(2)](https://user-images.githubusercontent.com/43184649/229689926-c7a9fad9-837b-43f5-8ea5-ffb66d711dc3.gif)
+
 
 for more details follow this
 
@@ -218,7 +220,7 @@ https://www.cssportal.com/css-loader-generator/
 
 https://loading.io/css/
 
-**Here is the code of this example, create the css folder and inside the scss file **
+**Here is the code of this example, create the css folder and inside the scss file**
 ```
 .lds-ripple {
     display: inline-block;
