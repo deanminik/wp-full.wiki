@@ -192,7 +192,36 @@ window.addEventListener("DOMContentLoaded", function () {
 
 ```
 
-Search js
+In this part of the js file in this function **getResult** This is an example in a **Synchronous** way and this is a bad way because the request will be low to make two request waiting to complete
+ 
+```
+  getResults() {
+
+    fetch('https://conape.go.cr/wp-json/wp/v2/posts?search=' + this.searchFieldInput.value)
+
+      .then(response => response.json())
+      .then(result_from_endpoint_posts => {
+
+        fetch('https://conape.go.cr/wp-json/wp/v2/pages?search=' + this.searchFieldInput.value)
+
+          .then(response => response.json())
+          .then(result_from_endpoint_pages => {
+
+            var combineResultsFromPagesAndPosts = result_from_endpoint_posts.concat(result_from_endpoint_pages);
+
+            this.resultsDiv.innerHTML = `
+              <h2>General information</h2>
+               ${combineResultsFromPagesAndPosts.length ? ' <ul>' : '<p>No general information matches that search.</p>'}
+               ${combineResultsFromPagesAndPosts.map(item => `<li><a href="${item.link}">${item.title.rendered}</a></li>`).join('')}
+               ${combineResultsFromPagesAndPosts.length ? ' </ul>' : ''}
+               `;
+            this.isSpinnerVisible = false;
+
+          })
+      })
+      .catch(error => console.error(error));
+
+  }
 ```
 
 
