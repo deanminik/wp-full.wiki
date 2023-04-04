@@ -123,6 +123,12 @@ If you save it you will see new files inside de build folder with css files, so 
 ![image](https://user-images.githubusercontent.com/43184649/229330748-6c53b827-3afb-4205-87a0-2673ef65bdb3.png)
 
 ## Live search 
+
+To create a live search of results we need to work with the **REST API** of WordPress used in the js file adding endpoints like:
+
+```
+wp-json/wp/v2/posts?search=congreso
+```
 ![Untitled design(2)](https://user-images.githubusercontent.com/43184649/229689926-c7a9fad9-837b-43f5-8ea5-ffb66d711dc3.gif)
 
 
