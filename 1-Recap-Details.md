@@ -198,6 +198,19 @@ you have to mix it with the function **wp_reset_postdata()** to clean the custom
 https://github.com/deanminik/wp-full/commit/02a3b7d7e3d748f2a036da347cdc6e6b78b8e317?diff=unified
 
 ## functions.php
+
+### Recommendations:
+If you think that your functions.php will increase a lot with code, maintaining will be a mess. Then can create an **inc** or **include** folder with the respective php files to implement in the functions.php that will keep more organized code, just using require 
+
+```
+require get_theme_file_path('/inc/search-route.php');
+```
+
+also can see this commit as an example
+
+[REST API add new custom route URL](https://github.com/deanminik/wp-full/commit/3d24200e4eb8383148f4e4e1655711ce1c642ba8)
+ 
+
 ### add_action();
 
 In WordPress, "actions" are a way for developers to add or modify functionality in specific places throughout the site.
@@ -215,8 +228,6 @@ The second parameter is the name of the function we want to call.
  
 See this example in this commit.
 https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb743/wp-content/themes/fictional-university-theme/functions.php
-
-## Header and footer
 
 ## PHP WordPress functions 
 
