@@ -57,5 +57,22 @@ Then that should work.
 
 ![image](https://user-images.githubusercontent.com/43184649/229582614-cb4ac50f-50c1-447b-a45f-1682c6d657aa.png)
 
+## Add custom properties inside the JSON result 
 
+Sometimes we need to add more properties inside the json array because WordPress doesn't add it 
+See this commit, in this case by default WordPress doesn't show the author's name, this only returns the id.
+
+![image](https://user-images.githubusercontent.com/43184649/229691734-76e12b94-0838-4836-bde1-cead748a664b.png)
+
+Fortunately WordPress create the endpoint to reach the  name. So if we use that endpoint from the id 
+
+![image](https://user-images.githubusercontent.com/43184649/229692093-bd80ac09-009d-4cce-8ef0-3876fbe2b813.png)
+
+That works because we are local. but with the external server you could get an error like this:
+
+![image](https://user-images.githubusercontent.com/43184649/229692281-f60820ef-80e3-44c8-95b8-9e0da1064ce3.png)
+
+
+
+[Modify the result of an^Crray of the request of the REST API](https://github.com/deanminik/wp-full/commit/74c2a8e866ee214dea7ac2a9f34166c05701468a)
 
