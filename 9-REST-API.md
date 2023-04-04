@@ -7,6 +7,8 @@ http://localhost/wpfull/wp-json/wp/v2/posts
 
 http://localhost/wpfull/wp-json/wp/v2/pages
 
+https://conape.go.cr/wp-json/wp/v2/media
+
 or
 
 http://localhost:port/wp-json/wp/v2/posts
@@ -78,4 +80,9 @@ That works because we are local. but with the external server you could get an e
 ![image](https://user-images.githubusercontent.com/43184649/229692281-f60820ef-80e3-44c8-95b8-9e0da1064ce3.png)
 
 
+## Custom endpoints for Custom Post Types
+
+Useful for creating json results from custom post types like, professor instead post or page.
+
+![image](https://user-images.githubusercontent.com/43184649/229695144-3adb1440-2e44-4d41-9a66-12fdd9d99bd9.png)
 
