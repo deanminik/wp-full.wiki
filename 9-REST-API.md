@@ -62,6 +62,11 @@ Then that should work.
 Sometimes we need to add more properties inside the json array because WordPress doesn't add it 
 See this commit, in this case by default WordPress doesn't show the author's name, this only returns the id.
 
+[Modify the result of an^Crray of the request of the REST API](https://github.com/deanminik/wp-full/commit/74c2a8e866ee214dea7ac2a9f34166c05701468a)
+
+72. REST API: Add New Custom Field
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7837914#questions/11735072
+
 ![image](https://user-images.githubusercontent.com/43184649/229691734-76e12b94-0838-4836-bde1-cead748a664b.png)
 
 Fortunately WordPress create the endpoint to reach the  name. So if we use that endpoint from the id 
@@ -73,6 +78,4 @@ That works because we are local. but with the external server you could get an e
 ![image](https://user-images.githubusercontent.com/43184649/229692281-f60820ef-80e3-44c8-95b8-9e0da1064ce3.png)
 
 
-
-[Modify the result of an^Crray of the request of the REST API](https://github.com/deanminik/wp-full/commit/74c2a8e866ee214dea7ac2a9f34166c05701468a)
 
