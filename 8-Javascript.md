@@ -170,10 +170,28 @@ https://github.com/deanminik/wp-full/blob/63ed00de1838af85cfd219ce1bdb976af5c2b3
 
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7741004#overview
 https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7742838?start=60#overview
+https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/lecture/7837908#questions/11735072
 
-In this case I will use javascript instead jquery 
+###Steps
 
-index.js
+Create the HTML elements like the input field inside the PHP file that you would like to show to receive inputs and show outputs. For example footer, header, etc 
+```
+<div class="search-overlay">
+	<div class="search-overlay__top">
+		<div class="container">
+			<i class="fa fa-search search-overlay__icon" aria-hidden="true"></i>
+			<input type="text" class="search-term" placeholder="What are you looking for?" id="search-term">
+			<i class="fa fa-window-close search-overlay__close" aria-hidden="true"></i>
+		</div>
+	</div>
+	<div class="container">
+		<div id="search-overlay__results">
+
+		</div>
+	</div>
+</div>
+```
+In the index.js add this code
 
 ```
 import "../css/style.scss";
@@ -189,6 +207,63 @@ window.addEventListener("DOMContentLoaded", function () {
    //event listener to ensure that the DOM is fully loaded before the code is executed.
     const search = new Search();
 });
+
+```
+As you could see, we imported the CSS file. Because we added a spinner created in CSS and called in the search.js meanwhile we are waiting for results of the request of the endpoints
+Here is the page.
+There are many pages of generator spinners: 
+
+https://www.cssportal.com/css-loader-generator/ 
+
+https://loading.io/css/
+
+Here is the code of this example, create the css folder and inside the scss file 
+.lds-ripple {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 80px;
+  }
+  .lds-ripple div {
+    position: absolute;
+    border: 4px solid #cef;
+    opacity: 1;
+    border-radius: 50%;
+    animation: lds-ripple 1s cubic-bezier(0, 0.2, 0.8, 1) infinite;
+  }
+  .lds-ripple div:nth-child(2) {
+    animation-delay: -0.5s;
+  }
+  @keyframes lds-ripple {
+    0% {
+      top: 36px;
+      left: 36px;
+      width: 0;
+      height: 0;
+      opacity: 0;
+    }
+    4.9% {
+      top: 36px;
+      left: 36px;
+      width: 0;
+      height: 0;
+      opacity: 0;
+    }
+    5% {
+      top: 36px;
+      left: 36px;
+      width: 0;
+      height: 0;
+      opacity: 1;
+    }
+    100% {
+      top: 0px;
+      left: 0px;
+      width: 72px;
+      height: 72px;
+      opacity: 0;
+    }
+  }
 
 ```
 
