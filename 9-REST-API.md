@@ -86,3 +86,7 @@ Useful for creating json results from custom post types like, professor instead 
 
 ![image](https://user-images.githubusercontent.com/43184649/229695144-3adb1440-2e44-4d41-9a66-12fdd9d99bd9.png)
 
+follow this commit:
+
+[REST API add new custom route URL](https://github.com/deanminik/wp-full/commit/3d24200e4eb8383148f4e4e1655711ce1c642ba8)
+
