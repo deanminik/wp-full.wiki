@@ -94,3 +94,5 @@ follow this commit:
 
 ### [Use keywords to search in URL, avoid SQL injection, multiple posts ty…](https://github.com/deanminik/wp-full/commit/c4d43332c44c108a201249571d0da12f31d75e81)
 …pe searching - Organize the result according to the post type
+
+### [Custom Layout & JSON based on Post Type](https://github.com/deanminik/wp-full/commit/dc37ed92efb35034b7857519a8e35c7e7c4e52a9)
