@@ -1,3 +1,5 @@
+## [Add content in a single post](https://github.com/deanminik/wp-full/commit/da614a9e40b62c91ea290d977abbc0a69bafc818)
+
 ## Word count
 
 ![image](https://user-images.githubusercontent.com/43184649/230115862-37e0d64a-d9b0-432b-bfd6-7a52c8ada7df.png)
@@ -42,7 +44,3 @@
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
 ![image](https://user-images.githubusercontent.com/43184649/230119584-2489ae62-3b29-49f9-9d77-14544b526c4d.png)
 
-
-
-
-## [Add content in a single post](https://github.com/deanminik/wp-full/commit/da614a9e40b62c91ea290d977abbc0a69bafc818)
