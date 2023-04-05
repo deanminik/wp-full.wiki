@@ -446,4 +446,4 @@ class Search {
 export default Search;
 
 ```
-**If you need to add custom post types in the result, you have to create custom json result. So go to point 9 to learn more about REST API **
+**If you need to add custom post types in the result, you have to create custom json result. So go to point 9 to learn more about REST API**
