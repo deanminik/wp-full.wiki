@@ -18,6 +18,11 @@
 ![image](https://user-images.githubusercontent.com/43184649/230116872-55bc0a95-355e-444c-bf32-a1f3c62dd2c5.png)
 ![image](https://user-images.githubusercontent.com/43184649/230116966-3760d23a-8ebb-42b6-976c-d2d8161acbca.png)
 
+### [Plugin 3 filter, add menu and submenu admin sidebar](https://github.com/deanminik/wp-full/commit/75a72b071cf7e1ca27f16a39994783c7ef4277de)
+#### [Custom Admin Menu Icon](https://github.com/deanminik/wp-full/commit/ea322dc69dbbe14a66cd9e847907cc8d782b5157)
+#### [Alternative: Manually Handling Admin Form Submit](https://github.com/deanminik/wp-full/commit/5e16dabb97ccfb4384030b0b50329ce425a25c1f)
+#### [Finishing Word Filter Plugin](https://github.com/deanminik/wp-full/commit/e2517797b0433f398727e371ad617032bb063ac2)
+
 
 ## Block type 
 
@@ -27,6 +32,11 @@
 ![image](https://user-images.githubusercontent.com/43184649/230117808-3700a96e-c71e-46f6-a462-647948c2b6cf.png)
 ![image](https://user-images.githubusercontent.com/43184649/230118205-af089eff-0d4b-474f-9546-4b3c84f04b31.png)
 
+### [Start creating custom block posts on Gutenberg builder](https://github.com/deanminik/wp-full/commit/0a484df602eec7def42306d09cd68a14b7d9d298)
+#### [The best way to work using JSX instead of normal js, node](https://github.com/deanminik/wp-full/commit/f6ac5f5f84c90a2eef6cef1c1883eb77a1845f6d)
+[Block type attribute: text input to edit the block](https://github.com/deanminik/wp-full/commit/d1efd2fed7f1e6a3d05344b4d13f40866368dde5)
+[Output of Our Block the error message](https://github.com/deanminik/wp-full/commit/606522fa291abe6df261e9497ebe038448e9f13d)
+[A better way of the previous example without attribute deprecated](https://github.com/deanminik/wp-full/commit/785c776aa03516c6a56c21d085b96df4f8bb5168)
 
 ## Database generates query
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
