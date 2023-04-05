@@ -231,6 +231,14 @@ https://github.com/deanminik/wp-full/blob/3348b8fe99439f0d899a55377704f81ffa7eb7
 
 ## PHP WordPress functions 
 
+### (sanitize_text_field) to avoid sql injection in the url
+
+```
+sanitize_text_field($data['term']) // (s) means search  | (sanitize_text_field) to avoid sql injection in the url    
+
+```
+https://github.com/deanminik/wp-full/commit/c4d43332c44c108a201249571d0da12f31d75e81
+
 ### Share variables of WordPress in javascript files
 Go to a function.php of your theme or main php file of your plugin folder and add this code:
 
