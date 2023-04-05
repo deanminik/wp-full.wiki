@@ -1,1 +1,31 @@
+## Word count
+
+![image](https://user-images.githubusercontent.com/43184649/230115862-37e0d64a-d9b0-432b-bfd6-7a52c8ada7df.png)
+![image](https://user-images.githubusercontent.com/43184649/230116161-f4ad441b-01fd-4716-9184-dd1d3d7a5995.png)
+![image](https://user-images.githubusercontent.com/43184649/230116287-22d4197a-0cf7-4d60-9389-184aefa93b98.png)
+
+
+## Word filter
+
+![image](https://user-images.githubusercontent.com/43184649/230116723-e4035569-ff25-4c48-a8f8-729ff1303d90.png)
+![image](https://user-images.githubusercontent.com/43184649/230116872-55bc0a95-355e-444c-bf32-a1f3c62dd2c5.png)
+![image](https://user-images.githubusercontent.com/43184649/230116966-3760d23a-8ebb-42b6-976c-d2d8161acbca.png)
+
+
+## Block type 
+
+![image](https://user-images.githubusercontent.com/43184649/230117349-79c4234a-3f24-4688-991a-839082ca4bab.png)
+![image](https://user-images.githubusercontent.com/43184649/230117555-160617eb-b276-4e0b-927e-18b1872c1d04.png)
+![image](https://user-images.githubusercontent.com/43184649/230117704-97390465-5dab-4cb6-b451-2275a6d0fc09.png)
+![image](https://user-images.githubusercontent.com/43184649/230117808-3700a96e-c71e-46f6-a462-647948c2b6cf.png)
+![image](https://user-images.githubusercontent.com/43184649/230118205-af089eff-0d4b-474f-9546-4b3c84f04b31.png)
+
+
+## Database generates query
+![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
+![image](https://user-images.githubusercontent.com/43184649/230119584-2489ae62-3b29-49f9-9d77-14544b526c4d.png)
+
+
+
+
 ## [Add content in a single post](https://github.com/deanminik/wp-full/commit/da614a9e40b62c91ea290d977abbc0a69bafc818)
