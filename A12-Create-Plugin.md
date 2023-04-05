@@ -34,9 +34,9 @@
 
 ### [Start creating custom block posts on Gutenberg builder](https://github.com/deanminik/wp-full/commit/0a484df602eec7def42306d09cd68a14b7d9d298)
 #### [The best way to work using JSX instead of normal js, node](https://github.com/deanminik/wp-full/commit/f6ac5f5f84c90a2eef6cef1c1883eb77a1845f6d)
-####[Block type attribute: text input to edit the block](https://github.com/deanminik/wp-full/commit/d1efd2fed7f1e6a3d05344b4d13f40866368dde5)
-####[Output of Our Block the error message](https://github.com/deanminik/wp-full/commit/606522fa291abe6df261e9497ebe038448e9f13d)
-####[A better way of the previous example without attribute deprecated](https://github.com/deanminik/wp-full/commit/785c776aa03516c6a56c21d085b96df4f8bb5168)
+#### [Block type attribute: text input to edit the block](https://github.com/deanminik/wp-full/commit/d1efd2fed7f1e6a3d05344b4d13f40866368dde5)
+#### [Output of Our Block the error message](https://github.com/deanminik/wp-full/commit/606522fa291abe6df261e9497ebe038448e9f13d)
+#### [A better way of the previous example without attribute deprecated](https://github.com/deanminik/wp-full/commit/785c776aa03516c6a56c21d085b96df4f8bb5168)
 
 ## Database generates query
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
