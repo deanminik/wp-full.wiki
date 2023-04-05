@@ -447,3 +447,5 @@ export default Search;
 
 ```
 **If you need to add custom post types in the result, you have to create custom json result. So go to point 9 to learn more about REST API**
+
+### [Traditional WordPress searching in case the user doesn't have access to javascript using the search page](https://github.com/deanminik/wp-full/commit/57b6bba0113d09b8cc748c1eb61664dfe2002217)
