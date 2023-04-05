@@ -92,4 +92,5 @@ follow this commit:
 
 ### [Create Your Own Raw JSON Data](https://github.com/deanminik/wp-full/commit/0288d1cb8e46ac23a08931b94596deeb17d83868)
 
-### [Create Your Own Raw JSON Data](https://github.com/deanminik/wp-full/commit/0288d1cb8e46ac23a08931b94596deeb17d83868)
+### [Use keywords to search in URL, avoid SQL injection, multiple posts ty…](https://github.com/deanminik/wp-full/commit/c4d43332c44c108a201249571d0da12f31d75e81)
+…pe searching - Organize the result according to the post type
