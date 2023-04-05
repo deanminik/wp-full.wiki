@@ -96,3 +96,7 @@ follow this commit:
 …pe searching - Organize the result according to the post type
 
 ### [Custom Layout & JSON based on Post Type](https://github.com/deanminik/wp-full/commit/dc37ed92efb35034b7857519a8e35c7e7c4e52a9)
+
+### [Search Logic That's Aware of Relationships](https://github.com/deanminik/wp-full/commit/f6987307b4e3e97cbafd9e02b799071f797ad245)
+
+### [Search Logic That's Aware of Relationships (Part 2)](https://github.com/deanminik/wp-full/commit/81ca5411273f37bad1168aaae031c64755e11258)
