@@ -90,3 +90,4 @@ follow this commit:
 
 [REST API add new custom route URL](https://github.com/deanminik/wp-full/commit/3d24200e4eb8383148f4e4e1655711ce1c642ba8)
 
+## [Create Your Own Raw JSON Data](https://github.com/deanminik/wp-full/commit/0288d1cb8e46ac23a08931b94596deeb17d83868)
