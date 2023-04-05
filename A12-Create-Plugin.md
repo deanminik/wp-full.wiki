@@ -4,6 +4,13 @@
 ![image](https://user-images.githubusercontent.com/43184649/230116161-f4ad441b-01fd-4716-9184-dd1d3d7a5995.png)
 ![image](https://user-images.githubusercontent.com/43184649/230116287-22d4197a-0cf7-4d60-9389-184aefa93b98.png)
 
+### [Plugin 2 how many words, characters, dashboard, etc Start using classes](https://github.com/deanminik/wp-full/commit/8c4c5c8d33a8a579824c1bda8beacd1fcb9ad7f1)
+
+#### [Register text and checkbox fields, display error message](https://github.com/deanminik/wp-full/commit/e2912b470544a8bd709d877e83cbebb20ac008bd)
+#### [Counting words, characters and read time ready](https://github.com/deanminik/wp-full/commit/ec86f79df5fad082dd774e59e7ee08c8d7775bda)
+#### [Add a spanish language to a plugin](https://github.com/deanminik/wp-full/commit/a69f52a49de9bb7b1390973fadff813da0614961)
+
+
 
 ## Word filter
 
