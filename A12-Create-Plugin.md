@@ -42,7 +42,7 @@
 
 ## Database generates query
 
-###Create your own table 
+### Create your own table 
 
 ![image](https://user-images.githubusercontent.com/43184649/231020752-29959f93-e24e-4aab-815f-19e9fb6ef2aa.png)
 
