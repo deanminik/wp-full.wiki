@@ -44,3 +44,5 @@
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
 ![image](https://user-images.githubusercontent.com/43184649/230119584-2489ae62-3b29-49f9-9d77-14544b526c4d.png)
 
+### [CHECKPOINT Custom SQL DATABASE](https://github.com/deanminik/wp-full/commit/6712ff114d9b7b357f743ef7df2aa5a147b095bd)
+
