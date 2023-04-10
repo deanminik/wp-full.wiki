@@ -26,6 +26,7 @@ add_filter('template_include', function($template) {
   return $template;
 }, 99);
 
+```
 Inside the code of the template like inc/template-pets.php you can add or create whatever you want 
 **Important to create a new page with the same slug **
 
