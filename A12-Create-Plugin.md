@@ -41,7 +41,9 @@
 #### [A better way of the previous example without attribute deprecated](https://github.com/deanminik/wp-full/commit/785c776aa03516c6a56c21d085b96df4f8bb5168)
 
 ## Database generates query
-Create your own table ### 
+
+###Create your own table 
+
 ![image](https://user-images.githubusercontent.com/43184649/231020752-29959f93-e24e-4aab-815f-19e9fb6ef2aa.png)
 
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
