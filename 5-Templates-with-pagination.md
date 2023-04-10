@@ -17,7 +17,7 @@ https://www.udemy.com/course/become-a-wordpress-developer-php-javascript/learn/l
 
 
 ## Another example to injects template part
-
+you can use this code in a new plugin or inside the functions file 
 ```
 add_filter('template_include', function($template) {
   if (is_page('pet-adoption')) {
