@@ -41,8 +41,14 @@
 #### [A better way of the previous example without attribute deprecated](https://github.com/deanminik/wp-full/commit/785c776aa03516c6a56c21d085b96df4f8bb5168)
 
 ## Database generates query
+Create your own table ### 
+![image](https://user-images.githubusercontent.com/43184649/231020752-29959f93-e24e-4aab-815f-19e9fb6ef2aa.png)
+
 ![image](https://user-images.githubusercontent.com/43184649/230119030-9c642590-905c-4216-a792-6e625bfdc13d.png)
 ![image](https://user-images.githubusercontent.com/43184649/230119584-2489ae62-3b29-49f9-9d77-14544b526c4d.png)
 
+
 ### [CHECKPOINT Custom SQL DATABASE](https://github.com/deanminik/wp-full/commit/6712ff114d9b7b357f743ef7df2aa5a147b095bd)
+
+
 
