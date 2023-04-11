@@ -1,20 +1,13 @@
 ## WordPress debug log or error reporting
 
 To enable WordPress debug log or error reporting, you can follow these steps:
-
-    Access your website's root directory via FTP or File Manager.
-
-    Look for the wp-config.php file and make a backup copy.
-
-    Edit the wp-config.php file and find the following line:
-
-    define('WP_DEBUG', false);
-
-    Replace the "false" with "true" to enable WordPress debug mode:
-
-    define('WP_DEBUG', true);
-
-    If you want to log the errors to a file, add the following code after the WP_DEBUG line:
+Access your website's root directory via FTP or File Manager.
+Look for the wp-config.php file and make a backup copy.
+edit the wp-config.php file and find the following line:
+define('WP_DEBUG', false);
+Replace the "false" with "true" to enable WordPress debug mode:
+define('WP_DEBUG', true);
+If you want to log the errors to a file, add the following code after the WP_DEBUG line:
 
 ```
 define('WP_DEBUG_LOG', true);
