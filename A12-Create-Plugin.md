@@ -54,5 +54,5 @@ This commit contain the files to work with the default table of posts and metapo
 
 
 This commit is with the files to work with a new custom table 
-### [Creating our custom table](https://github.com/deanminik/wp-full/commit/5a8bea60c370475e4432454312a3b100a42a3aab)
+### [Creating our custom table and insert method](https://github.com/deanminik/wp-full/commit/5a8bea60c370475e4432454312a3b100a42a3aab)
 
