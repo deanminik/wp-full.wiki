@@ -56,3 +56,10 @@ This commit contain the files to work with the default table of posts and metapo
 This commit is with the files to work with a new custom table 
 ### [Creating our custom table and insert method](https://github.com/deanminik/wp-full/commit/5a8bea60c370475e4432454312a3b100a42a3aab)
 
+#### [Querying Our Table](https://github.com/deanminik/wp-full/commit/2e5e45e99a5094fa99c1e08312b3d4d2f583e6fe)
+
+#### [Building dynamic Queries](https://github.com/deanminik/wp-full/commit/1a13f7edb7d4ce193049fb40b0a051af16b9dc99)
+
+#### [Form to create a pet in our database](https://github.com/deanminik/wp-full/commit/82fae2dc5bc3da38150b150b0dccd67a3beacece)
+
+#### [Delete pet from front-page](https://github.com/deanminik/wp-full/commit/6cb85a88473ec305baf15fa53ccdda85bf2936af)
