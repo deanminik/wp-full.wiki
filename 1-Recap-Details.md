@@ -1,3 +1,43 @@
+## WordPress debug log or error reporting
+
+To enable WordPress debug log or error reporting, you can follow these steps:
+
+    Access your website's root directory via FTP or File Manager.
+
+    Look for the wp-config.php file and make a backup copy.
+
+    Edit the wp-config.php file and find the following line:
+
+    define('WP_DEBUG', false);
+
+    Replace the "false" with "true" to enable WordPress debug mode:
+
+    define('WP_DEBUG', true);
+
+    If you want to log the errors to a file, add the following code after the WP_DEBUG line:
+
+```
+define('WP_DEBUG_LOG', true);
+define('WP_DEBUG_DISPLAY', false);
+```
+    Save the changes to the wp-config.php file and upload it back to your server.
+
+Once WordPress debug mode is enabled, you can find the debug log file in the /wp-content/ directory with the name "debug.log". The file will contain a record of all PHP errors, warnings, and notices that occur on your website.
+
+**I can not see the debug.log inside wp-content **
+
+If you are unable to find the debug.log file inside the wp-content directory, it is possible that WordPress debug mode is not enabled or there was some issue with creating the log file.
+
+ it is possible that the directory doesn't have write permissions. In this case, you can try creating the debug.log file manually and set the appropriate file permissions.
+
+To add permission to a file in Linux, you can use the chmod command followed by the permission settings and the file name.
+To add all permissions (read, write, and execute) for the owner, group, and others, you can use the following command:
+```
+chmod 777 /path/to/file
+
+```
+**However, giving full permissions to a file can be a security risk, so use it with caution. It's recommended to give the minimum permissions necessary for the file to function properly.**
+
 ## Database
 https://codex.wordpress.org/Database_Description
 ![image](https://user-images.githubusercontent.com/43184649/227752977-14b6cc4d-482a-435f-8993-121dfa6f416d.png)
