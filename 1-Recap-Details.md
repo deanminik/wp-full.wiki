@@ -24,7 +24,7 @@ Save the changes to the wp-config.php file and upload it back to your server.
 
 Once WordPress debug mode is enabled, you can find the debug log file in the /wp-content/ directory with the name "debug.log". The file will contain a record of all PHP errors, warnings, and notices that occur on your website.
 
-**I can not see the debug.log inside wp-content **
+**I can not see the debug.log inside wp-content**
 
 If you are unable to find the debug.log file inside the wp-content directory, it is possible that WordPress debug mode is not enabled or there was some issue with creating the log file.
 
