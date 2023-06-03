@@ -4,6 +4,7 @@ Hi! To work with SASS on your computer please follow these recommendations:
 https://nodejs.org/en/
 
 # 2-Inside this folder SASS, add these commands to your terminal.
+To install a default package.js 
 ```
 npm init -y
 ```
