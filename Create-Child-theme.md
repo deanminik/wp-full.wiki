@@ -13,8 +13,8 @@ Inside the child theme directory you just created, create a new file named "styl
  Theme Name: Hello Child
  Theme URI: arweb.com
  Description: Child theme of Hello Elementor
- Author: Dean 
- Template: name of the parent theme folder 
+ Author: Dean
+ Template: name of the parent theme folder
  Version: 1.0.0
  Text Domain: name of the parent theme folder
 */
@@ -24,7 +24,7 @@ Inside the child theme directory you just created, create a new file named "styl
 
 ## 3. Create a functions.php File:
 
-In the same child theme directory, create a new file named "functions.php." 
+In the same child theme directory, create a new file named "functions.php."
 Open "functions.php" and add the following code:
 
 ```
