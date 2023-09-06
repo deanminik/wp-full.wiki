@@ -8,6 +8,7 @@
 
     Inside the child theme directory you just created, create a new file named "style.css."
     Open "style.css" with a text editor and add the following code at the top:
+
 ```
 /*
  Theme Name: Hello Child
