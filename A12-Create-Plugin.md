@@ -1,10 +1,11 @@
 
 ## Allow SVG
 
-Create a folder directory
+Create a folder directory.
+
 Create a php file with this:
 
-``
+```
 <?php
 /*
 Plugin Name: SVG Upload
@@ -28,7 +29,7 @@ function allow_svg_upload( $mimes ) {
     return $mimes;
 }
 add_filter( 'mime_types', 'allow_svg_upload' );
-``
+```
 
 ## [Add content in a single post](https://github.com/deanminik/wp-full/commit/da614a9e40b62c91ea290d977abbc0a69bafc818)
 
