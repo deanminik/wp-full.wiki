@@ -1,3 +1,39 @@
+## Allow SVG
+
+Create a folder directory
+Create a php file with this:
+
+``
+<?php
+/*
+Plugin Name: SVG Upload
+Plugin URI: 
+Description: Allows uploading SVG images to the WordPress media library.
+Version: 1.0.0
+Author: deanimik
+Author URI: https://github.com/deanminik
+License: GPLv2 or later
+*/
+
+
+// Allow SVG uploads
+
+function add_svg_to_upload_mimes( $upload_mimes ) {
+    $upload_mimes['svg'] = 'image/svg+xml';
+    $upload_mimes['svgz'] = 'image/svg+xml';
+    return $upload_mimes;
+}
+add_filter( 'upload_mimes', 'add_svg_to_upload_mimes', 10, 1 );
+
+function allow_svg_upload( $mimes ) {
+    $mimes['svg'] = 'image/svg+xml';
+    $mimes['svgz'] = 'image/svg+xml';
+    return $mimes;
+}
+add_filter( 'mime_types', 'allow_svg_upload' );
+
+``
+
 ## [Add content in a single post](https://github.com/deanminik/wp-full/commit/da614a9e40b62c91ea290d977abbc0a69bafc818)
 
 ## Word count
