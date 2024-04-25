@@ -68,4 +68,4 @@ add_shortcode('related_posts_by_author', 'related_posts_by_author_shortcode');
 
 **Add this shortcode to a specific page**
 
-related_posts_by_author
+[related_posts_by_author]
