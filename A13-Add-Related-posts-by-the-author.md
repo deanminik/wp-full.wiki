@@ -1,3 +1,5 @@
+Add this code to the functions.php
+
 ```
 //ADD RELATED POSTS
 function display_related_posts_by_author() {
@@ -63,3 +65,7 @@ function related_posts_by_author_shortcode() {
 add_shortcode('related_posts_by_author', 'related_posts_by_author_shortcode');
 
 ```
+
+**Add this shortcode to a specific page**
+
+related_posts_by_author
