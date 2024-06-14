@@ -47,11 +47,12 @@ add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);
 ``` 
 
 Then you can add the code:
-``
+
+``` 
 wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) 
 
 ``` 
-Like this 
+Like this:
 
 ```
 <?php
