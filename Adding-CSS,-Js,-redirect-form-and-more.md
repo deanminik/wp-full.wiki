@@ -13,33 +13,114 @@ Therefore, in terms of performance, it is recommended to use filemtime() to get 
 ```
 
 If you are using a Child theme like this: 
-**<?php**
-**// Exit if accessed directly**
-**if ( !defined( 'ABSPATH' ) ) exit;**
+```
 
-**// BEGIN ENQUEUE PARENT ACTION**
-**// AUTO GENERATED - Do not modify or remove comment markers above or below:**
 
-**if ( !function_exists( 'chld_thm_cfg_locale_css' ) ):**
-    **function chld_thm_cfg_locale_css( $uri ){**
-        **if ( empty( $uri ) && is_rtl() && file_exists( get_template_directory() . '/rtl.css' ) )**
-            **$uri = get_template_directory_uri() . '/rtl.css';**
-        **return $uri;**
-    **}**
-**endif;**
-**add_filter( 'locale_stylesheet_uri', 'chld_thm_cfg_locale_css' );**
-         
-**if ( !function_exists( 'child_theme_configurator_css' ) ):**
-    **function child_theme_configurator_css() {**
-        **wp_enqueue_style( 'chld_thm_cfg_child', trailingslashit( get_stylesheet_directory_uri() ) . 'style.css', array( 'hello-elementor','hello-elementor','hello-elementor-theme-style','hello-elementor-header-footer' ) );**
-    **}**
-**endif;**
-**add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 ); **
+
+  
+
+  <form action="/Output/" method="post" onsubmit="FormatInput(); return false;" id="formatform">
+  
+ 
+--
+  |   |   |   | Welcome to the new PHP Formatter! We've given PHP Formatter a new design as well as a new engine! The new engine features: Blazingly fast, on the fly formatting of all scripts!PHP 4 and PHP 5 supportHandy syntax check functionAbility to create your own coding styles, or to use builtin stylesProper handling of doc comments, and alternative control structures
+  |   |   | 123456789101112131415161718192021222324252627282930           <?php// Exit if accessed directlyif (!defined('ABSPATH'))    exit;// BEGIN ENQUEUE PARENT ACTION// AUTO GENERATED - Do not modify or remove comment markers above or below:if (!function_exists('chld_thm_cfg_locale_css')):    function chld_thm_cfg_locale_css($uri)    {        if (empty($uri) && is_rtl() && file_exists(get_template_directory() . '/rtl.css'))            $uri = get_template_directory_uri() . '/rtl.css';        return $uri;    }endif;add_filter('locale_stylesheet_uri', 'chld_thm_cfg_locale_css');if (!function_exists('child_theme_configurator_css')):    function child_theme_configurator_css()    {        wp_enqueue_style('chld_thm_cfg_child', trailingslashit(get_stylesheet_directory_uri()) . 'style.css', array(            'hello-elementor',            'hello-elementor',            'hello-elementor-theme-style',            'hello-elementor-header-footer'        ));    }endif;add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);                                                            Formatting took: 227 ms                           PHP Formatter made by Spark Labs         Copyright Gerben van Veenendaal | 123456789101112131415161718192021222324252627282930 | <?php// Exit if accessed directlyif (!defined('ABSPATH'))    exit;// BEGIN ENQUEUE PARENT ACTION// AUTO GENERATED - Do not modify or remove comment markers above or below:if (!function_exists('chld_thm_cfg_locale_css')):    function chld_thm_cfg_locale_css($uri)    {        if (empty($uri) && is_rtl() && file_exists(get_template_directory() . '/rtl.css'))            $uri = get_template_directory_uri() . '/rtl.css';        return $uri;    }endif;add_filter('locale_stylesheet_uri', 'chld_thm_cfg_locale_css');if (!function_exists('child_theme_configurator_css')):    function child_theme_configurator_css()    {        wp_enqueue_style('chld_thm_cfg_child', trailingslashit(get_stylesheet_directory_uri()) . 'style.css', array(            'hello-elementor',            'hello-elementor',            'hello-elementor-theme-style',            'hello-elementor-header-footer'        ));    }endif;add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);
+123456789101112131415161718192021222324252627282930 | <?php// Exit if accessed directlyif (!defined('ABSPATH'))    exit;// BEGIN ENQUEUE PARENT ACTION// AUTO GENERATED - Do not modify or remove comment markers above or below:if (!function_exists('chld_thm_cfg_locale_css')):    function chld_thm_cfg_locale_css($uri)    {        if (empty($uri) && is_rtl() && file_exists(get_template_directory() . '/rtl.css'))            $uri = get_template_directory_uri() . '/rtl.css';        return $uri;    }endif;add_filter('locale_stylesheet_uri', 'chld_thm_cfg_locale_css');if (!function_exists('child_theme_configurator_css')):    function child_theme_configurator_css()    {        wp_enqueue_style('chld_thm_cfg_child', trailingslashit(get_stylesheet_directory_uri()) . 'style.css', array(            'hello-elementor',            'hello-elementor',            'hello-elementor-theme-style',            'hello-elementor-header-footer'        ));    }endif;add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);
+
+
+
+  </form>
+  
+  
+  
+ 
+
+PHP Formatter
+HomeFeaturesContactAbout
+				
+Welcome to the new PHP Formatter!
+We've given PHP Formatter a new design as well as a new engine! The new engine features:
+
+    Blazingly fast, on the fly formatting of all scripts!
+    PHP 4 and PHP 5 support
+    Handy syntax check function
+    Ability to create your own coding styles, or to use builtin styles
+    Proper handling of doc comments, and alternative control structures
+
+
+
+			
+InputStyleFormat
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+	<?php
+// Exit if accessed directly
+if (!defined('ABSPATH'))
+    exit;
+
+// BEGIN ENQUEUE PARENT ACTION
+// AUTO GENERATED - Do not modify or remove comment markers above or below:
+
+if (!function_exists('chld_thm_cfg_locale_css')):
+    function chld_thm_cfg_locale_css($uri)
+    {
+        if (empty($uri) && is_rtl() && file_exists(get_template_directory() . '/rtl.css'))
+            $uri = get_template_directory_uri() . '/rtl.css';
+        return $uri;
+    }
+endif;
+add_filter('locale_stylesheet_uri', 'chld_thm_cfg_locale_css');
+
+if (!function_exists('child_theme_configurator_css')):
+    function child_theme_configurator_css()
+    {
+        wp_enqueue_style('chld_thm_cfg_child', trailingslashit(get_stylesheet_directory_uri()) . 'style.css', array(
+            'hello-elementor',
+            'hello-elementor',
+            'hello-elementor-theme-style',
+            'hello-elementor-header-footer'
+        ));
+    }
+endif;
+add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);
+Download Formatting took: 227 ms
+PHP Formatter made by [Spark Labs](http://www.sparklabs.nl/)  
+Copyright Gerben van Veenendaal
+``
 
 Then you can add the code:
-
+``
 wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) 
 
+``` 
 Like this 
 
 ```
