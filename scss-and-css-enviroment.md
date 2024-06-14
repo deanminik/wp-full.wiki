@@ -1,22 +1,72 @@
-Hi! To work with SASS on your computer please follow these recommendations:
+# How to Work with SASS for CSS
 
-# 1-Install node on your computer.
-https://nodejs.org/en/
+Hi! To work with SASS on your computer, please follow these recommendations:
 
-# 2-Inside this folder SASS, add these commands to your terminal.
-To install a default package.js 
-```
-npm init -y
-```
+## 1. Install Node.js on Your Computer
+- Visit the [Node.js website](https://nodejs.org/en/) and download the installer for your operating system.
+- Follow the installation instructions to set up Node.js.
 
-# Then 
-```
-npm install sass --save-dev
-```
+![Node.js Logo](https://nodejs.org/static/images/logo.svg)
 
-You will see node_modules and the package.json
+## 2. Set Up Your SASS Project
+- Open your terminal and navigate to the folder where you want to set up SASS.
 
-# 3- Read your changes
-```
-npx sass --watch custom.scss:custom.css
-```
+### Initialize a `package.json` File
+- Run the following command to create a default `package.json` file:
+    ```sh
+    npm init -y
+    ```
+
+![Package.json Icon](https://img.icons8.com/color/48/000000/npm.png)
+
+### Install SASS
+- Run the following command to install SASS as a development dependency:
+    ```sh
+    npm install sass --save-dev
+    ```
+
+![SASS Logo](https://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg)
+
+- After installation, you will see a `node_modules` directory and a `package.json` file in your project folder.
+
+## 3. Compile SASS to CSS
+- To watch for changes in your SASS files and compile them to CSS, use the following command:
+    ```sh
+    npx sass --watch custom.scss:custom.css
+    ```
+
+![Terminal Icon](https://img.icons8.com/color/48/000000/console.png)
+
+## Additional Tips:
+- **Use Variables:** SASS allows you to define variables for colors, fonts, and other CSS properties, making your styles more manageable.
+    ```scss
+    $primary-color: #3498db;
+    body {
+        background-color: $primary-color;
+    }
+    ```
+- **Nesting:** SASS supports nesting, which helps keep your styles organized.
+    ```scss
+    nav {
+        ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            li { display: inline-block; }
+        }
+    }
+    ```
+- **Mixins:** Reuse common patterns with mixins.
+    ```scss
+    @mixin border-radius($radius) {
+        -webkit-border-radius: $radius;
+           -moz-border-radius: $radius;
+            -ms-border-radius: $radius;
+                border-radius: $radius;
+    }
+    .box { @include border-radius(10px); }
+    ```
+
+## Resources
+- [SASS Documentation](https://sass-lang.com/documentation)
+- [Node.js Documentation](https://nodejs.org/en/docs/)
