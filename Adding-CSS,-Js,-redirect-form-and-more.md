@@ -13,7 +13,7 @@ Therefore, in terms of performance, it is recommended to use filemtime() to get 
 ```
 
 If you are using a Child theme like this: 
-```
+```php
  <?php
 // Exit if accessed directly
 if (!defined('ABSPATH'))
@@ -48,13 +48,13 @@ add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10);
 
 Then you can add the code:
 
-``` 
+```php
 wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) 
 
 ``` 
 Like this:
 
-```
+```php
 <?php
 // Exit if accessed directly
 if ( !defined( 'ABSPATH' ) ) exit;
@@ -97,7 +97,7 @@ To integrate your existing wp_enqueue_style call with the recommended approach, 
 ## Add webp images 
 
 ### Enable upload for webp image files.
-```
+```php
 function webp_upload_mimes($existing_mimes) {
     $existing_mimes['webp'] = 'image/webp';
     return $existing_mimes;
@@ -106,7 +106,7 @@ add_filter('mime_types', 'webp_upload_mimes');
 ```
 ### Enable preview / thumbnail for webp image files.
 
-```
+```php
 function webp_is_displayable($result, $path) {
     if ($result === false) {
         $displayable_image_types = array( IMAGETYPE_WEBP );
@@ -127,7 +127,7 @@ add_filter('file_is_displayable_image', 'webp_is_displayable', 10, 2);
 
 ## Redirect page with php 
 
-```
+```php
 $current_url = home_url($_SERVER['REQUEST_URI']);
 if (strpos($current_url, '/soluciones-por-industria/puertos/') == true) {
 	header("Location: https://www.matra.co.cr/content/");
