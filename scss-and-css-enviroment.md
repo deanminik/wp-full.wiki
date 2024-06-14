@@ -25,7 +25,8 @@ Hi! To work with SASS on your computer, please follow these recommendations:
     npm install sass --save-dev
     ```
 
-![SASS Logo](https://sass-lang.com/assets/img/logos/logo-b6e1ef6e.svg)
+![SASS Logo](https://github.com/deanminik/wp-full/assets/43184649/51e1548d-80a3-40a4-87c2-083a8f9121f8)
+
 
 - After installation, you will see a `node_modules` directory and a `package.json` file in your project folder.
 
