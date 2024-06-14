@@ -8,7 +8,7 @@ On the other hand, defining a constant for the version number will always result
 
 Therefore, in terms of performance, it is recommended to use filemtime() to get the last modified time of the CSS file as the version number when enqueuing CSS files in WordPress, like this:
 
-```
+```php
     wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) );
 ```
 
