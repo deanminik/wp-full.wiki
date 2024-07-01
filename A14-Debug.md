@@ -2,7 +2,9 @@
 
 ## Enable Debug Mode:
 
-Edit the wp-config.php file in the root directory of your WordPress installation. Add or modify the following lines to enable debugging:
+Edit the wp-config.php file in the root directory of your WordPress installation.
+Look for the line that says /* **That's all, stop editing! Happy blogging. ***/. Just before this line, add or modify the following code:
+
 
 ```php
 define( 'WP_DEBUG', true );
