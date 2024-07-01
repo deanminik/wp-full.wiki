@@ -1,6 +1,7 @@
 # To identify the critical error on your WordPress website, you can follow these steps:
 
-Enable Debug Mode:
+## Enable Debug Mode:
+
 Edit the wp-config.php file in the root directory of your WordPress installation. Add or modify the following lines to enable debugging:
 
 ```php
