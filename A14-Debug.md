@@ -15,6 +15,26 @@ define( 'WP_DEBUG_DISPLAY', false );
 
 This will cause errors to be logged in a log file instead of being displayed on screen, which is safer and helps maintain the appearance of the site for visitors.
 
+Enable WordPress debugging mode
+```php
+define('WP_DEBUG', true);
+```
+
+Enable displaying of errors and warnings
+```php
+define('WP_DEBUG_DISPLAY', true);
+```
+
+Save errors in a log file in the wp-content directory
+```php
+define('WP_DEBUG_LOG', true);
+```
+
+Disable displaying errors on screen for production (optional)
+```php
+@ini_set('display_errors', 0);
+```
+
 ## Review the Debug Log file:
 
 Once debug mode is enabled, WordPress will start logging errors in the debug.log file located in the wp-content directory. You can access this file and review it for details about the error.
