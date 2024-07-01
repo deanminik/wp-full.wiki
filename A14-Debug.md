@@ -12,13 +12,16 @@ define( 'WP_DEBUG_DISPLAY', false );
 
 This will cause errors to be logged in a log file instead of being displayed on screen, which is safer and helps maintain the appearance of the site for visitors.
 
-Review the Debug Log file:
+## Review the Debug Log file:
+
 Once debug mode is enabled, WordPress will start logging errors in the debug.log file located in the wp-content directory. You can access this file and review it for details about the error.
 
-Disable plugins and themes:
+## Disable plugins and themes:
+
 Often, critical errors are caused by conflicting plugins or themes. You can temporarily disable all plugins and switch to a default theme (such as Twenty Twenty-One) to see if the error persists.
 To disable plugins, you can rename the plugins folder in wp-content to something like plugins_disabled.
 To change the theme, you can rename your current theme folder in wp-content/themes.
 
-Check the server logs:
+## Check the server logs:
+
 In addition to the WordPress debug.log file, you can also review your web server's error logs. The location of these logs varies by server and hosting configuration. Consult your hosting provider's documentation for details on how to access these logs.
