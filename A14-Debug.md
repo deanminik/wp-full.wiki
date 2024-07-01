@@ -25,7 +25,7 @@ Enable displaying of errors and warnings
 define('WP_DEBUG_DISPLAY', true);
 ```
 
-Save errors in a log file in the wp-content directory
+Save errors in a log file in the wp-content directory | File name: **debug.log**
 ```php
 define('WP_DEBUG_LOG', true);
 ```
