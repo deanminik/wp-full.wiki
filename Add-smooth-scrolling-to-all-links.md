@@ -1,3 +1,5 @@
+```
+
 $(document).ready(function(){
   // Add smooth scrolling to all links
   $("a").on('click', function(event) {
@@ -22,3 +24,15 @@ $(document).ready(function(){
     } // End if
   });
 });
+```
+
+
+## Add margin 
+
+```
+//css
+scroll-margin-top: 150px;
+
+```
+
+This is useful if you have a sticky header, so if you click to the anchor this wont cover part of the sectio n
