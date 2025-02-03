@@ -1,98 +1,47 @@
 ## Add css files 
 
-In terms of performance, using filemtime() to get the last modified time of the CSS file as the version number is better than defining a constant for the version number.
+```
+function enqueue_child_theme_styles() {
+    // Define the path to your custom CSS file.
+    $css_path = get_stylesheet_directory() . '/css/custom.css';
+    
+    // Generate a version number based on the file's last modification time.
+    // This ensures that browsers load the updated file when changes occur.
+    $version = file_exists($css_path) ? filemtime($css_path) : false;
+    
+    // Enqueue the stylesheet.
+    wp_enqueue_style(
+        'child-custom-css', // A unique handle for your stylesheet.
+        get_stylesheet_directory_uri() . '/css/custom.css', // URL to the stylesheet.
+        array(), // Dependencies (if any). Leave empty if there are none.
+        $version, // Version number for cache busting.
+        'all' // Media for which this stylesheet has been defined (e.g., 'all', 'screen').
+    );
+}
+add_action('wp_enqueue_scripts', 'enqueue_child_theme_styles');
 
-The reason for this is that using filemtime() ensures that the version number changes whenever the CSS file is modified, which allows the browser to cache the file for a longer period of time when it hasn't changed. This can reduce the number of requests and improve website performance.
-
-On the other hand, defining a constant for the version number will always result in the same version number being used, even if the CSS file has been modified. This can cause the browser to unnecessarily fetch the file more frequently, even if it hasn't changed.
-
-Therefore, in terms of performance, it is recommended to use filemtime() to get the last modified time of the CSS file as the version number when enqueuing CSS files in WordPress, like this:
-
-```php
-    wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) );
 ```
 
-If you are using a Child theme like this: 
-```php
- <?php
-// Exit if accessed directly
-if (!defined('ABSPATH'))
-    exit;
+### Quick Breakdown
 
-// BEGIN ENQUEUE PARENT ACTION
-// AUTO GENERATED - Do not modify or remove comment markers above or below:
+#### File Path & Versioning
 
-if (!function_exists('chld_thm_cfg_locale_css')):
-    function chld_thm_cfg_locale_css($uri)
-    {
-        if (empty($uri) && is_rtl() && file_exists(get_template_directory() . '/rtl.css'))
-            $uri = get_template_directory_uri() . '/rtl.css';
-        return $uri;
-    }
-endif;
-add_filter('locale_stylesheet_uri', 'chld_thm_cfg_locale_css');
+- **File Path:**  
+  We set the path to your CSS file.
+- **Versioning:**  
+  We use `filemtime()` to automatically update the version number whenever the file changes. This is a great way to bust cache.
 
-if (!function_exists('child_theme_configurator_css')):
-    function child_theme_configurator_css()
-    {
-        wp_enqueue_style('chld_thm_cfg_child', trailingslashit(get_stylesheet_directory_uri()) . 'style.css', array(
-            'hello-elementor',
-            'hello-elementor',
-            'hello-elementor-theme-style',
-            'hello-elementor-header-footer'
-        ));
-    }
-endif;
-add_action('wp_enqueue_scripts', 'child_theme_configurator_css', 10); 
-``` 
+#### Enqueueing the Style
 
-Then you can add the code:
+- **Function:**  
+  `wp_enqueue_style` is used to properly load your stylesheet.
+- **Dependencies:**  
+  Adjust the dependencies array if your stylesheet depends on other styles.
+- **Media Parameter:**  
+  The media parameter `'all'` means the stylesheet applies to all devices.
 
-```php
-wp_enqueue_style( 'custom_css', get_theme_file_uri( '/scss/custom.css' ), array(), filemtime( get_theme_file_path( '/scss/custom.css' ) ) 
+This method works just like your JS file versioning—ensuring that users always get the latest version of your CSS without the hassle of manual cache clearing.
 
-``` 
-Like this:
-
-```php
-<?php
-// Exit if accessed directly
-if ( !defined( 'ABSPATH' ) ) exit;
-
-// BEGIN ENQUEUE PARENT ACTION
-// AUTO GENERATED - Do not modify or remove comment markers above or below:
-
-if ( !function_exists( 'chld_thm_cfg_locale_css' ) ):
-    function chld_thm_cfg_locale_css( $uri ){
-        if ( empty( $uri ) && is_rtl() && file_exists( get_template_directory() . '/rtl.css' ) )
-            $uri = get_template_directory_uri() . '/rtl.css';
-        return $uri;
-    }
-endif;
-add_filter( 'locale_stylesheet_uri', 'chld_thm_cfg_locale_css' );
-
-if ( !function_exists( 'child_theme_configurator_css' ) ):
-    function child_theme_configurator_css() {
-        // Enqueue child theme style.css
-        wp_enqueue_style(
-            'chld_thm_cfg_child',
-            trailingslashit( get_stylesheet_directory_uri() ) . 'style.css',
-            array( 'hello-elementor', 'hello-elementor-theme-style', 'hello-elementor-header-footer' )
-        );
-
-        // Enqueue custom CSS
-        wp_enqueue_style(
-            'custom_css',
-            get_theme_file_uri('/scss/custom.css'),
-            array(), // Add dependencies here if needed
-            filemtime(get_theme_file_path('/scss/custom.css')) // Cache-busting by using file modification time
-        );
-    }
-endif;
-add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 );
-
-```
-To integrate your existing wp_enqueue_style call with the recommended approach, you simply need to place your existing code inside a function and then hook that function to the wp_enqueue_scripts action. This ensures that WordPress knows when and how to load your custom stylesheet.
 
 ## Add JS Files
 Add this code into the functions.php file in your theme or child theme
