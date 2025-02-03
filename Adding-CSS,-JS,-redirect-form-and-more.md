@@ -118,6 +118,17 @@ function enqueue_child_theme_scripts() {
 add_action('wp_enqueue_scripts', 'enqueue_child_theme_scripts');
 ```
 
+### Explanation:
+
+*get_stylesheet_directory_uri() vs. get_template_directory_uri():
+Since you're using a child theme, use get_stylesheet_directory_uri() to ensure you're loading the file from your child theme rather than the parent theme.
+*filemtime():
+This function returns the last modified time of the file. By using this as the version number, your browser will always load the newest version of your file after you make changes.
+*Dependencies and Footer Loading:
+You can adjust the dependencies array (currently set to array('jquery')) if your script depends on other libraries. Setting the last parameter to true loads the script in the footer, which is often recommended for better performance.
+
+This method is widely used in WordPress development to efficiently manage script loading and ensure that any updates to your JavaScript file are recognized immediately.
+
 ## Add webp images 
 
 ### Enable upload for webp image files.
