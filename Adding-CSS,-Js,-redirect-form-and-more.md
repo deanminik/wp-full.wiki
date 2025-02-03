@@ -95,6 +95,8 @@ add_action( 'wp_enqueue_scripts', 'child_theme_configurator_css', 10 );
 To integrate your existing wp_enqueue_style call with the recommended approach, you simply need to place your existing code inside a function and then hook that function to the wp_enqueue_scripts action. This ensures that WordPress knows when and how to load your custom stylesheet.
 
 ## Add JS Files
+Add this code into the functions.php file in your theme or child theme
+
 ```php
 function enqueue_child_theme_scripts() {
     // Define the path to your custom JS file
