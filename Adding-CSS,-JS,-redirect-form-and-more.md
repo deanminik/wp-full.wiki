@@ -1,4 +1,5 @@
 ## Add css files 
+Add this code into you functions.php file
 
 ```php
 function enqueue_child_theme_styles() {
