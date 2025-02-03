@@ -1,6 +1,6 @@
 ## Add css files 
 
-```
+```php
 function enqueue_child_theme_styles() {
     // Define the path to your custom CSS file.
     $css_path = get_stylesheet_directory() . '/css/custom.css';
