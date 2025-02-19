@@ -2,26 +2,23 @@
 ```
 //form 
 jQuery(document).ready(function () {
-		if (jQuery(".row-form")) {
-			document.addEventListener('wpcf7mailsent', function (event) {
-				setTimeout(function () {
-					location.reload();
-				}, 10000);
-			}, false);
-		}
-	});
+    document.addEventListener('wpcf7mailsent', function (event) {
+        setTimeout(function () {
+            window.location = window.location.origin + "/gracias/";
+        }, 10000);
+    }, false);
+});
 // end form 
 ```
 ## Redirect thank page  
 ```
-var thanks = "https://www.westcoastrealtycr.com/thanks/"
-var pageURL = $(location).attr("href");
-if (pageURL == thanks) {
-	console.log("thanks page")
+var thanks = window.location.origin + "/gracias/";
+var pageURL = window.location.href;
+if (pageURL === thanks) {
     setTimeout(function () {
-      window.location = "https://www.westcoastrealtycr.com";
+        window.location = window.location.origin;
     }, 10000);
-  }
+}
 
 ```
 ## Redirect after 404 
