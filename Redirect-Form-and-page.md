@@ -1,24 +1,27 @@
 ## Redirect form 
 ```
-//form 
-jQuery(document).ready(function () {
+//REDIRECT FORM 
+document.addEventListener('DOMContentLoaded', function () {
+    // GO THANKS PAGE: Listen for the 'wpcf7mailsent' event and redirect after 10 seconds
     document.addEventListener('wpcf7mailsent', function (event) {
-        setTimeout(function () {
-            window.location = window.location.origin + "/gracias/";
-        }, 10000);
-    }, false);
-});
-// end form 
+      setTimeout(function () {
+        window.location.href = window.location.origin + "/gracias/";
+      }, 10000);
+    });
+  });
 ```
 ## Redirect thank page  
 ```
-var thanks = window.location.origin + "/gracias/";
-var pageURL = window.location.href;
-if (pageURL === thanks) {
-    setTimeout(function () {
-        window.location = window.location.origin;
-    }, 10000);
-}
+//REDIRECT FORM 
+document.addEventListener('DOMContentLoaded', function () {  
+    // GO FROM THANKS PAGE TO HOME: If the current URL is the thanks page, redirect to home after 10 seconds
+    var thanksPage = window.location.origin + "/gracias/";
+    if (window.location.href === thanksPage) {
+      setTimeout(function () {
+        window.location.href = window.location.origin;
+      }, 10000);
+    }
+  });
 
 ```
 ## Redirect after 404 
