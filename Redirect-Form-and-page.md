@@ -1,5 +1,5 @@
 ## Redirect form 
-```
+```js
 //REDIRECT FORM 
 document.addEventListener('DOMContentLoaded', function () {
     // GO THANKS PAGE: Listen for the 'wpcf7mailsent' event and redirect after 10 seconds
@@ -11,8 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 ```
 ## Redirect thank page  
-```
-//REDIRECT FORM 
+```js
 document.addEventListener('DOMContentLoaded', function () {  
     // GO FROM THANKS PAGE TO HOME: If the current URL is the thanks page, redirect to home after 10 seconds
     var thanksPage = window.location.origin + "/gracias/";
