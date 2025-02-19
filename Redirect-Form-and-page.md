@@ -34,22 +34,20 @@ Note that this script will make a request to the same page and will work as long
 **Add this code before the </body> close tag in your 404.php file in your betheme or another theme. Also wrap the code with <script> tag **
 
 ```js
-
-	  // GO FROM 404 TO HOME: Check if the current page returns a 404 status and redirect to home after 10 seconds
-	  (function () {
-	    var currentUrl = window.location.href;
-	    var xhr = new XMLHttpRequest();
-	    xhr.open('HEAD', currentUrl);
-	    xhr.onreadystatechange = function () {
-	      if (xhr.readyState === XMLHttpRequest.DONE) {
-	        if (xhr.status === 404) {
-	          setTimeout(function () {
-	            window.location.href = window.location.origin;
-	          }, 10000);
-	        }
-	      }
-	    };
-	    xhr.send();
-	  })();
-	
+// GO FROM 404 TO HOME: Check if the current page returns a 404 status and redirect to home after 10 seconds
+(function () {
+    var currentUrl = window.location.href;
+    var xhr = new XMLHttpRequest();
+    xhr.open('HEAD', currentUrl);
+    xhr.onreadystatechange = function () {
+        if (xhr.readyState === XMLHttpRequest.DONE) {
+            if (xhr.status === 404) {
+                setTimeout(function () {
+                    window.location.href = window.location.origin;
+                }, 10000);
+            }
+        }
+    };
+    xhr.send();
+})();
 ```
