@@ -1,5 +1,5 @@
 ## Redirect form 
-```js
+```
 //REDIRECT FORM 
 document.addEventListener('DOMContentLoaded', function () {
     // GO THANKS PAGE: Listen for the 'wpcf7mailsent' event and redirect after 10 seconds
