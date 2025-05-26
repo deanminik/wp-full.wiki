@@ -31,6 +31,8 @@ define('WP_DEBUG_LOG', true);
 ```
 
 Disable displaying errors on screen for production (optional)
+ 1 Esto significa que cualquier error, warning, notice o fatal error se mostrará directamente en el navegador cuando ocurra.
+ 0 Los errores siguen ocurriendo, pero no se muestran al usuario.
 ```php
 @ini_set('display_errors', 0);
 ```
